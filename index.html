@@ -1,0 +1,1067 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AGD do kuchni bez ściemy — przewodnik zakupowy 2026</title>
+<meta name="description" content="Dogłębny przewodnik po kuchennym AGD: na co patrzeć, które technologie są warte pieniędzy, a które są tylko bajerem.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8D%B3%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Schibsted+Grotesk:ital,wght@0,400..900;1,400..900&family=JetBrains+Mono:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+<style>
+/* ============ DESIGN TOKENS ============ */
+:root{
+  --paper:#FAF5EC;
+  --paper-2:#FFFDF7;
+  --ink:#221C14;
+  --ink-soft:#6B6053;
+  --ink-faint:#998D7C;
+  --line:#E6DCC8;
+  --line-soft:#EFE7D6;
+  --terra:#C2541F;
+  --terra-deep:#933C12;
+  --terra-wash:#F6E3D4;
+  --green:#2F6B4A;
+  --green-wash:#E2EEE3;
+  --red:#AE3B2A;
+  --red-wash:#F6E0DA;
+  --amber:#9A7117;
+  --amber-wash:#F4EAD0;
+  --blue:#2D5A78;
+  --blue-wash:#E0EAF1;
+  --serif:"Fraunces",Georgia,"Times New Roman",serif;
+  --sans:"Schibsted Grotesk","Segoe UI",system-ui,-apple-system,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+  --maxw:74rem;
+  --shadow:0 1px 2px rgba(60,40,20,.05),0 10px 30px -12px rgba(60,40,20,.14);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:4.5rem}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{
+  background:var(--paper);
+  color:var(--ink);
+  font-family:var(--sans);
+  font-size:1.0625rem;
+  line-height:1.65;
+  -webkit-font-smoothing:antialiased;
+  position:relative;
+}
+/* paper grain */
+body::before{
+  content:"";position:fixed;inset:0;pointer-events:none;z-index:2000;opacity:.05;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+::selection{background:var(--terra);color:#fff}
+
+/* ============ PROGRESS BAR ============ */
+.progress{position:fixed;top:0;left:0;right:0;height:4px;z-index:100;background:transparent}
+.progress i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--terra),var(--terra-deep))}
+
+/* ============ LAYOUT ============ */
+.layout{max-width:var(--maxw);margin:0 auto;padding:0 1.25rem;display:grid;grid-template-columns:15.5rem minmax(0,1fr);gap:3rem}
+main{min-width:0;padding-bottom:6rem}
+@media(max-width:1080px){.layout{display:block}}
+
+/* ============ TOC ============ */
+.toc{padding-top:2.5rem}
+.toc-inner{position:sticky;top:1.5rem}
+.toc details{border:1px solid var(--line);border-radius:14px;background:var(--paper-2);overflow:hidden}
+.toc summary{cursor:pointer;list-style:none;padding:.8rem 1rem;font-weight:700;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--terra-deep);display:flex;align-items:center;gap:.5rem}
+.toc summary::-webkit-details-marker{display:none}
+.toc summary::before{content:"☰";font-size:.9rem}
+.toc ol{list-style:none;padding:.25rem .5rem .75rem}
+.toc a{display:flex;align-items:baseline;gap:.55rem;padding:.32rem .55rem;border-radius:8px;text-decoration:none;color:var(--ink-soft);font-size:.84rem;line-height:1.3;transition:background .15s,color .15s}
+.toc a .n{font-family:var(--mono);font-size:.66rem;color:var(--ink-faint);min-width:1.2rem}
+.toc a:hover{background:var(--terra-wash);color:var(--terra-deep)}
+.toc a.on{background:var(--ink);color:var(--paper)}
+.toc a.on .n{color:var(--terra-wash)}
+@media(max-width:1080px){
+  .toc{padding-top:1rem}
+  .toc-inner{position:static}
+}
+
+/* ============ HERO ============ */
+.hero{padding:4.5rem 0 3rem;position:relative}
+.hero::before{
+  content:"";position:absolute;top:-4rem;right:-14rem;width:34rem;height:34rem;border-radius:50%;
+  background:radial-gradient(circle at center,rgba(194,84,31,.16),transparent 65%);pointer-events:none
+}
+.kicker{font-family:var(--mono);font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--terra-deep);display:inline-flex;align-items:center;gap:.6rem}
+.kicker::before{content:"";width:2.2rem;height:2px;background:var(--terra)}
+.hero h1{
+  font-family:var(--serif);font-optical-sizing:auto;font-weight:560;
+  font-size:clamp(2.6rem,6.4vw,4.9rem);line-height:1.02;letter-spacing:-.015em;margin:.9rem 0 1.4rem;
+}
+.hero h1 em{font-style:italic;font-weight:430;color:var(--terra)}
+.hero .lede{font-size:clamp(1.05rem,1.6vw,1.25rem);color:var(--ink-soft);max-width:42rem;line-height:1.6}
+.hero .meta{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.8rem}
+.hero .meta span{font-family:var(--mono);font-size:.7rem;letter-spacing:.04em;padding:.38rem .75rem;border:1px solid var(--line);border-radius:999px;background:var(--paper-2);color:var(--ink-soft)}
+/* load stagger */
+.hero>*{opacity:0;transform:translateY(14px);animation:rise .7s cubic-bezier(.2,.7,.2,1) forwards}
+.hero>*:nth-child(2){animation-delay:.08s}.hero>*:nth-child(3){animation-delay:.16s}.hero>*:nth-child(4){animation-delay:.24s}.hero>*:nth-child(5){animation-delay:.32s}
+@keyframes rise{to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.hero>*{animation:none;opacity:1;transform:none}}
+
+/* ============ LEGEND ============ */
+.legend{border:1.5px solid var(--ink);border-radius:18px;background:var(--paper-2);padding:1.5rem 1.6rem;margin:1.5rem 0 0;box-shadow:var(--shadow)}
+.legend h2{font-family:var(--serif);font-size:1.3rem;font-weight:600;margin-bottom:.9rem}
+.legend .row{display:grid;grid-template-columns:auto 1fr;gap:.7rem 1rem;align-items:start;margin-bottom:.65rem}
+.legend .row p{font-size:.95rem;color:var(--ink-soft)}
+.legend .row:last-child{margin-bottom:0}
+
+/* ============ CHIPS (verdicts) ============ */
+.chip{
+  display:inline-flex;align-items:center;gap:.4em;white-space:nowrap;
+  font-family:var(--mono);font-size:.66rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;
+  padding:.3em .8em .28em;border-radius:999px;border:1px solid;vertical-align:.15em;
+}
+.chip::before{content:"";width:.5em;height:.5em;border-radius:50%;background:currentColor}
+.chip.w{color:var(--green);background:var(--green-wash);border-color:color-mix(in srgb,var(--green) 35%,transparent)}
+.chip.b{color:var(--red);background:var(--red-wash);border-color:color-mix(in srgb,var(--red) 35%,transparent)}
+.chip.z{color:var(--amber);background:var(--amber-wash);border-color:color-mix(in srgb,var(--amber) 40%,transparent)}
+
+/* ============ SECTIONS ============ */
+.sec{padding-top:4.5rem}
+.sec.in .sec-head{opacity:1;transform:none}
+.sec-head{display:grid;grid-template-columns:auto 1fr;gap:1.4rem;align-items:start;margin-bottom:2rem;
+  opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.7,.2,1)}
+@media(prefers-reduced-motion:reduce){.sec-head{opacity:1!important;transform:none!important;transition:none}}
+.sec-no{font-family:var(--serif);font-style:italic;font-weight:330;font-size:clamp(3rem,6vw,4.6rem);line-height:.9;color:var(--terra);opacity:.85;min-width:2ch;text-align:right}
+.sec-kicker{font-family:var(--mono);font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-faint);margin-bottom:.35rem}
+.sec h2{font-family:var(--serif);font-weight:580;font-size:clamp(1.7rem,3.4vw,2.5rem);line-height:1.08;letter-spacing:-.01em}
+.sec .lead{margin-top:.8rem;color:var(--ink-soft);font-size:1.05rem;max-width:44rem}
+.sec h3{font-family:var(--serif);font-weight:600;font-size:1.35rem;margin:2.4rem 0 .9rem;letter-spacing:-.005em}
+.sec h3 .tag{font-family:var(--mono);font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:var(--terra-deep);background:var(--terra-wash);padding:.25em .7em;border-radius:999px;vertical-align:.35em;margin-left:.5rem;font-style:normal;font-weight:700}
+.sec p+p{margin-top:.8rem}
+.sec>p,.sec>ul,.sec>ol{max-width:46rem}
+.sec a{color:var(--terra-deep);text-decoration-color:color-mix(in srgb,var(--terra) 45%,transparent);text-underline-offset:3px}
+mark{background:linear-gradient(180deg,transparent 55%,var(--terra-wash) 55%);color:inherit;padding:0 .1em}
+.sec ul{padding-left:1.2rem}
+.sec ul li+li{margin-top:.4rem}
+
+/* ============ RULE CARDS (golden rules) ============ */
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:1rem;margin-top:1.6rem;counter-reset:rule}
+.rule{counter-increment:rule;border:1px solid var(--line);border-radius:16px;background:var(--paper-2);padding:1.3rem 1.3rem 1.2rem;position:relative;box-shadow:var(--shadow);transition:transform .2s ease,border-color .2s}
+.rule:hover{transform:translateY(-3px);border-color:var(--terra)}
+.rule::before{content:counter(rule,decimal-leading-zero);font-family:var(--mono);font-size:.68rem;color:var(--terra);letter-spacing:.1em}
+.rule b{display:block;font-family:var(--serif);font-weight:620;font-size:1.18rem;line-height:1.25;margin:.45rem 0 .5rem}
+.rule p{font-size:.92rem;color:var(--ink-soft)}
+
+/* ============ SPEC TABLES ============ */
+.tablewrap{overflow-x:auto;margin:1.3rem 0;border:1px solid var(--line);border-radius:14px;background:var(--paper-2);box-shadow:var(--shadow)}
+table.spec{width:100%;border-collapse:collapse;font-size:.92rem;min-width:640px}
+table.spec th{font-family:var(--mono);font-size:.64rem;letter-spacing:.13em;text-transform:uppercase;text-align:left;color:var(--terra-deep);background:var(--terra-wash);padding:.7rem .95rem;border-bottom:1.5px solid var(--ink)}
+table.spec td{padding:.72rem .95rem;border-bottom:1px solid var(--line-soft);vertical-align:top}
+table.spec tr:last-child td{border-bottom:0}
+table.spec td:first-child{font-weight:700;white-space:nowrap}
+table.spec td:last-child{font-family:var(--mono);font-size:.8rem;color:var(--terra-deep)}
+table.spec tbody tr:hover{background:color-mix(in srgb,var(--terra-wash) 40%,transparent)}
+
+/* ============ VERDICT LIST ============ */
+.vlist{list-style:none;padding:0;margin:1.1rem 0;max-width:none!important}
+.vlist li{display:grid;grid-template-columns:7.2rem 1fr;gap:.9rem;padding:.85rem .4rem;border-bottom:1px dashed var(--line);align-items:start}
+.vlist li:last-child{border-bottom:0}
+.vlist li>div{font-size:.97rem}
+.vlist b{font-weight:700}
+.vlist .why{color:var(--ink-soft)}
+@media(max-width:600px){.vlist li{grid-template-columns:1fr;gap:.3rem}}
+
+/* ============ BOXES ============ */
+.box{border-radius:14px;padding:1.05rem 1.25rem;margin:1.3rem 0;font-size:.95rem;max-width:46rem;border:1px solid}
+.box b.t{display:block;font-family:var(--mono);font-size:.66rem;letter-spacing:.15em;text-transform:uppercase;margin-bottom:.4rem}
+.box.trap{background:var(--red-wash);border-color:color-mix(in srgb,var(--red) 30%,transparent)}
+.box.trap b.t{color:var(--red)}
+.box.pro{background:var(--green-wash);border-color:color-mix(in srgb,var(--green) 30%,transparent)}
+.box.pro b.t{color:var(--green)}
+.box.note{background:var(--blue-wash);border-color:color-mix(in srgb,var(--blue) 30%,transparent)}
+.box.note b.t{color:var(--blue)}
+.box p+p{margin-top:.5rem}
+
+/* ============ DEEP DIVES ============ */
+details.deep{border:1px solid var(--line);border-left:4px solid var(--terra);border-radius:12px;background:var(--paper-2);margin:1.3rem 0;max-width:46rem;overflow:hidden}
+details.deep summary{cursor:pointer;list-style:none;padding:.9rem 1.2rem;font-weight:700;font-size:.95rem;display:flex;gap:.7rem;align-items:baseline;transition:background .15s}
+details.deep summary::-webkit-details-marker{display:none}
+details.deep summary::before{content:"+";font-family:var(--mono);color:var(--terra);font-weight:700;font-size:1.05rem;transition:transform .2s}
+details.deep[open] summary::before{content:"–"}
+details.deep summary:hover{background:var(--terra-wash)}
+details.deep summary .pre{font-family:var(--mono);font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:var(--terra-deep)}
+details.deep .body{padding:.2rem 1.2rem 1.2rem;font-size:.94rem;color:var(--ink-soft)}
+details.deep .body p+p{margin-top:.6rem}
+details.deep .body strong{color:var(--ink)}
+
+/* ============ PRICE TIERS ============ */
+.tiers{display:grid;grid-template-columns:repeat(auto-fit,minmax(13.5rem,1fr));gap:1rem;margin:1.4rem 0}
+.tier{border:1px solid var(--line);border-radius:16px;padding:1.15rem 1.2rem;background:var(--paper-2);box-shadow:var(--shadow);position:relative}
+.tier.hot{border:1.5px solid var(--terra);background:linear-gradient(180deg,var(--terra-wash),var(--paper-2) 55%)}
+.tier.hot::after{content:"najlepszy stosunek";position:absolute;top:-.7rem;right:.9rem;font-family:var(--mono);font-size:.58rem;letter-spacing:.12em;text-transform:uppercase;background:var(--terra);color:#fff;padding:.25em .7em;border-radius:999px}
+.tier i{font-style:normal;font-family:var(--mono);font-size:.64rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-faint)}
+.tier b{display:block;font-family:var(--serif);font-size:1.45rem;font-weight:620;margin:.3rem 0 .45rem;letter-spacing:-.01em}
+.tier p{font-size:.88rem;color:var(--ink-soft)}
+
+/* ============ PULL QUOTE ============ */
+.pull{border-left:4px solid var(--terra);padding:.4rem 0 .4rem 1.4rem;margin:2rem 0;max-width:44rem}
+.pull p{font-family:var(--serif);font-style:italic;font-weight:480;font-size:clamp(1.25rem,2.2vw,1.6rem);line-height:1.35;color:var(--ink)}
+.pull cite{display:block;margin-top:.5rem;font-style:normal;font-family:var(--mono);font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-faint)}
+
+/* ============ ENERGY LABEL MOCK ============ */
+.elabel{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;margin:1.4rem 0;max-width:46rem}
+@media(max-width:640px){.elabel{grid-template-columns:1fr}}
+.elabel .card{border:1px solid var(--line);border-radius:14px;background:var(--paper-2);padding:1.1rem 1.2rem;box-shadow:var(--shadow)}
+.elabel .card h4{font-family:var(--mono);font-size:.66rem;letter-spacing:.13em;text-transform:uppercase;color:var(--ink-faint);margin-bottom:.8rem}
+.ebar{display:flex;align-items:center;gap:.5rem;margin:.22rem 0}
+.ebar i{font-style:normal;font-family:var(--mono);font-weight:700;font-size:.72rem;color:#fff;padding:.14em 0;border-radius:3px;text-align:center;flex:none}
+.ebar small{font-family:var(--mono);font-size:.62rem;color:var(--ink-faint)}
+
+/* ============ CALCULATOR ============ */
+.calc{border:1.5px solid var(--ink);border-radius:18px;background:var(--paper-2);box-shadow:var(--shadow);padding:1.5rem 1.6rem;margin:1.6rem 0}
+.calc h3{margin-top:0!important}
+.calc .ctl{display:flex;flex-wrap:wrap;align-items:center;gap:1rem;margin:1rem 0 1.2rem;padding:.9rem 1rem;background:var(--terra-wash);border-radius:12px}
+.calc .ctl label{font-weight:700;font-size:.92rem}
+.calc input[type=range]{flex:1;min-width:10rem;accent-color:var(--terra)}
+.calc output{font-family:var(--mono);font-weight:700;font-size:1.05rem;color:var(--terra-deep);min-width:7.5rem;text-align:right}
+.calc .presets{display:flex;gap:.4rem;flex-wrap:wrap}
+.calc .presets button{font-family:var(--mono);font-size:.66rem;letter-spacing:.05em;padding:.35em .8em;border-radius:999px;border:1px solid var(--line);background:var(--paper);cursor:pointer;color:var(--ink-soft)}
+.calc .presets button:hover{border-color:var(--terra);color:var(--terra-deep)}
+table.costs{width:100%;border-collapse:collapse;font-size:.9rem}
+table.costs th{font-family:var(--mono);font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;text-align:right;color:var(--ink-faint);padding:.5rem .6rem;border-bottom:1.5px solid var(--ink)}
+table.costs th:first-child{text-align:left}
+table.costs td{padding:.55rem .6rem;border-bottom:1px solid var(--line-soft);text-align:right;font-family:var(--mono);font-size:.84rem}
+table.costs td:first-child{text-align:left;font-family:var(--sans);font-weight:600;font-size:.9rem}
+table.costs td:first-child small{display:block;font-weight:400;color:var(--ink-faint);font-size:.76rem}
+table.costs .yr{color:var(--terra-deep);font-weight:700}
+table.costs tr.hl td{background:color-mix(in srgb,var(--amber-wash) 55%,transparent)}
+
+/* ============ BRAND MAP ============ */
+.brands{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1rem;margin:1.4rem 0}
+.brand{border:1px solid var(--line);border-radius:16px;background:var(--paper-2);padding:1.15rem 1.2rem;box-shadow:var(--shadow)}
+.brand b{font-family:var(--serif);font-size:1.15rem;font-weight:640}
+.brand .who{font-family:var(--mono);font-size:.68rem;color:var(--terra-deep);margin:.2rem 0 .5rem;letter-spacing:.03em}
+.brand p{font-size:.88rem;color:var(--ink-soft)}
+
+/* ============ CHECKLISTS ============ */
+.checks{display:grid;grid-template-columns:repeat(auto-fit,minmax(18rem,1fr));gap:1.1rem;margin:1.4rem 0}
+.check{border:1px solid var(--line);border-radius:14px;background:var(--paper-2);padding:1.1rem 1.2rem;break-inside:avoid}
+.check h4{font-family:var(--serif);font-size:1.1rem;font-weight:640;margin-bottom:.6rem;display:flex;gap:.5rem;align-items:baseline}
+.check ul{list-style:none;padding:0}
+.check li{padding:.3rem 0 .3rem 1.6rem;position:relative;font-size:.9rem;border-bottom:1px dotted var(--line-soft)}
+.check li:last-child{border-bottom:0}
+.check li::before{content:"";position:absolute;left:0;top:.52rem;width:.85rem;height:.85rem;border:1.5px solid var(--ink-faint);border-radius:4px}
+
+/* ============ FOOTER ============ */
+.foot{margin-top:5rem;padding-top:2rem;border-top:1.5px solid var(--ink);font-size:.85rem;color:var(--ink-soft)}
+.foot .sig{font-family:var(--serif);font-style:italic;font-size:1.05rem;color:var(--ink)}
+.foot ul{list-style:none;padding:.8rem 0 0}
+.foot li{padding:.15rem 0}
+.foot a{color:var(--terra-deep)}
+
+/* ============ PRINT ============ */
+@media print{
+  body::before,.progress,.toc{display:none}
+  .layout{display:block;max-width:none}
+  .sec{padding-top:1.5rem}
+  details.deep{display:none}
+  .hero{padding:1rem 0}
+  #sciaga{page-break-before:always}
+  .check{border:1px solid #999}
+  a{text-decoration:none;color:inherit}
+}
+</style>
+</head>
+<body>
+<div class="progress" aria-hidden="true"><i id="pbar"></i></div>
+
+<div class="layout">
+<nav class="toc" aria-label="Spis treści">
+  <div class="toc-inner">
+    <details id="tocbox">
+      <summary>Spis treści</summary>
+      <ol>
+        <li><a href="#filozofia"><span class="n">01</span>Filozofia zakupu</a></li>
+        <li><a href="#plyta"><span class="n">02</span>Płyta grzewcza</a></li>
+        <li><a href="#piekarnik"><span class="n">03</span>Piekarnik</a></li>
+        <li><a href="#lodowka"><span class="n">04</span>Lodówka</a></li>
+        <li><a href="#zmywarka"><span class="n">05</span>Zmywarka</a></li>
+        <li><a href="#okap"><span class="n">06</span>Okap</a></li>
+        <li><a href="#mikrofala"><span class="n">07</span>Mikrofalówka</a></li>
+        <li><a href="#male-agd"><span class="n">08</span>Małe AGD</a></li>
+        <li><a href="#smart"><span class="n">09</span>Smart AGD</a></li>
+        <li><a href="#energia"><span class="n">10</span>Energia i pieniądze</a></li>
+        <li><a href="#marki"><span class="n">11</span>Marki bez ściemy</a></li>
+        <li><a href="#budzet"><span class="n">12</span>Strategie budżetowe</a></li>
+        <li><a href="#flagi"><span class="n">13</span>Słownik ściemy</a></li>
+        <li><a href="#sciaga"><span class="n">14</span>Ściąga do sklepu</a></li>
+      </ol>
+    </details>
+  </div>
+</nav>
+
+<main>
+<header class="hero">
+  <p class="kicker">Przewodnik zakupowy · czerwiec 2026</p>
+  <h1>AGD do kuchni <em>bez ściemy</em></h1>
+  <p class="lede">Na co naprawdę patrzeć, które technologie są warte swojej ceny, a które są tylko bajerem na pudełku. Od płyty indukcyjnej po ekspres — po polsku, po ludzku, z konkretami i cenami.</p>
+  <div class="meta">
+    <span>14 rozdziałów</span>
+    <span>ceny PLN · orientacyjne</span>
+    <span>rynek polski / UE</span>
+    <span>stan: czerwiec 2026</span>
+  </div>
+  <section class="legend" aria-label="Legenda werdyktów">
+    <h2>Jak czytać werdykty</h2>
+    <div class="row"><span class="chip w">Warto</span><p>Funkcja, która realnie zmienia codzienne życie albo zwraca się w rachunkach. Tu wydawaj pieniądze.</p></div>
+    <div class="row"><span class="chip z">To zależy</span><p>Świetna dla konkretnego stylu życia, zbędna dla pozostałych. Sprawdź, czy opisany scenariusz to Ty.</p></div>
+    <div class="row"><span class="chip b">Bajer</span><p>Brzmi pięknie w reklamie, w praktyce nie używasz albo wręcz przeszkadza. Nie dopłacaj ani złotówki.</p></div>
+  </section>
+</header>
+
+<section class="sec" id="filozofia">
+  <header class="sec-head">
+    <span class="sec-no">01</span>
+    <div>
+      <p class="sec-kicker">Zanim cokolwiek włożysz do koszyka</p>
+      <h2>Siedem złotych zasad</h2>
+      <p class="lead">Sprzedawca AGD ma jeden cel: przesunąć Cię o półkę wyżej. Te zasady to filtr, który oddziela realną wartość od marketingu — działa dla każdego sprzętu w tym przewodniku.</p>
+    </div>
+  </header>
+
+  <div class="rules">
+    <div class="rule"><b>Płać za to, czego dotykasz codziennie</b><p>Płyta, zmywarka, lodówka i ekspres pracują u Ciebie 365 dni w roku — tu różnica między „ok" a „świetnym" boli albo cieszy codziennie. Piekarnik włączany dwa razy w tygodniu może być spokojnie ze średniej półki.</p></div>
+    <div class="rule"><b>Mechanika przed elektroniką</b><p>Dopłacaj do silnika inwerterowego, litych zawiasów, metalowych prowadnic i dobrych uszczelek — nie do ekranu dotykowego. Elektronika psuje się pierwsza, a moduł sterowania potrafi kosztować ⅓ ceny sprzętu.</p></div>
+    <div class="rule"><b>Klasa energetyczna ma wagę × czas pracy</b><p>Lodówka pracuje 24/7 — tu klasa to realne setki złotych rocznie. Piekarnik pracuje 3 godziny w tygodniu — tu klasa to marketing. Zanim dopłacisz za literkę, policz godziny pracy (kalkulator w rozdziale 10).</p></div>
+    <div class="rule"><b>Hałas to parametr komfortu nr 1</b><p>W kuchni otwartej na salon decybele czytaj jak drugą cenę. Zmywarka 42 dB kontra 46 dB i okap 55 dB kontra 68 dB na roboczym biegu — to różnica między „rozmawiamy przy stole" a „czekamy, aż skończy".</p></div>
+    <div class="rule"><b>Im mniej smart, tym dłuższe życie</b><p>Wi-Fi ma być dodatkiem do dobrej mechaniki, nigdy powodem zakupu. Chmura producenta umiera szybciej niż kompresor, a ekran w drzwiach lodówki zestarzeje się jak każdy tablet — lodówka zostanie na 15 lat.</p></div>
+    <div class="rule"><b>Kupujesz koncern i serwis, nie logo</b><p>Bosch i Siemens to ta sama fabryka. Whirlpool w Europie to dziś grupa Beko. „Niemiecka marka" bywa składana w Turcji — i odwrotnie, to żadna wada. Liczy się seria sprzętu i sieć serwisowa w Polsce (rozdział 11).</p></div>
+    <div class="rule"><b>Najpierw instalacja, potem sprzęt</b><p>Pełna moc indukcji wymaga 400 V (dwóch–trzech faz), okap kanału 150 mm, zmywarka — Aquastopa, a lodówka do zabudowy — wentylacji. Sprzęt za 8 000 zł na złej instalacji działa jak ten za 2 000 zł.</p></div>
+  </div>
+
+  <div class="pull">
+    <p>Najdroższy sprzęt to ten kupiony dwa razy. Drugi najdroższy — ten z funkcjami, których nigdy nie włączysz.</p>
+    <cite>motto tego przewodnika</cite>
+  </div>
+
+  <div class="box note"><b class="t">Zakres przewodnika</b><p>Mówimy o kuchni: płyta, piekarnik, lodówka, zmywarka, okap, mikrofalówka i małe AGD. Pralkę i suszarkę celowo pomijam — to inna bajka (i zwykle inna część mieszkania). Ceny podaję orientacyjnie dla rynku polskiego, połowa 2026.</p></div>
+</section>
+
+<section class="sec" id="plyta">
+  <header class="sec-head">
+    <span class="sec-no">02</span>
+    <div>
+      <p class="sec-kicker">Sprzęt po sprzęcie</p>
+      <h2>Płyta grzewcza</h2>
+      <p class="lead">Najczęściej dotykany sprzęt w kuchni — i ten, gdzie różnica między tanim a dobrym jest odczuwalna przy każdym posiłku. W 2026 dyskusja jest właściwie zamknięta: <mark>indukcja wygrała</mark>. Pytanie brzmi tylko: która indukcja.</p>
+    </div>
+  </header>
+
+  <h3>Dlaczego indukcja</h3>
+  <p>Indukcja grzeje garnek, a nie płytę — pole magnetyczne wzbudza prąd bezpośrednio w ferromagnetycznym dnie naczynia. Efekt: <strong>do ~90% energii trafia do jedzenia</strong> (gaz: 40–55%, ceramika/promiennik: ~65–70%), litr wody wrze w 2–3 minuty, a powierzchnia wokół garnka pozostaje względnie chłodna — rozlane mleko nie przywiera, ścierasz je od razu. Płyta ceramiczna (promiennikowa) ma dziś sens tylko przy skrajnie ciasnym budżecie — a i wtedy lepsza jest <em>tania indukcja</em> niż dobra ceramika.</p>
+
+  <h3>Na co patrzeć <span class="tag">tabela parametrów</span></h3>
+  <div class="tablewrap"><table class="spec">
+    <thead><tr><th>Parametr</th><th>Dlaczego ważny</th><th>Celuj w</th></tr></thead>
+    <tbody>
+      <tr><td>Regulacja niskich mocy</td><td>Tanie płyty na poziomach 1–4 nie grzeją ciągle, tylko pulsują (włącz–wyłącz). Sos się przypala „na dwójce", czekolada się warzy. Najważniejszy parametr, którego nie ma w żadnej tabelce sklepowej — szukaj w recenzjach i testach.</td><td>grzanie ciągłe na niskich poziomach</td></tr>
+      <tr><td>Sterowanie</td><td>Suwak (slider) ustawia moc jednym ruchem palca. Przyciski „+/–" wymagają 9 stuknięć, żeby przejść z 14 na 5 — irytacja na lata. Fizyczne lub magnetyczne pokrętło to klasa sama w sobie.</td><td>suwak lub pokrętło</td></tr>
+      <tr><td>Moc i przyłącze</td><td>Pełna moc płyty (7,2–7,4 kW) wymaga 400 V (2–3 fazy). Na jednej fazie w bloku płyta musi mieć funkcję ograniczenia mocy — inaczej wybija korki albo nie wolno jej podłączyć.</td><td>funkcja limitu mocy, jeśli masz 230 V</td></tr>
+      <tr><td>Liczba falowników</td><td>Pola pracują w parach na wspólnych falownikach: booster na jednym polu przycina moc sąsiada. Im więcej niezależnych falowników, tym mniej kompromisów przy gotowaniu na 3–4 polach.</td><td>min. 2 falowniki, premium: 4</td></tr>
+      <tr><td>Strefa łączona (bridge/flex)</td><td>Dwa pola łączą się w jedno duże pod gęsiarkę, brytfannę lub grill. Bezcenne, jeśli takich naczyń używasz; martwe, jeśli nie.</td><td>1 strefa flex</td></tr>
+      <tr><td>Hałas</td><td>Indukcja buczy: cienkie dna garnków brzęczą, booster uruchamia wentylator chłodzący falowniki. Lepsze płyty i lepsze garnki = ciszej.</td><td>recenzje + ciężkie garnki</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Technologie i funkcje — werdykty</h3>
+  <ul class="vlist">
+    <li><span class="chip w">Warto</span><div><b>Booster</b> — <span class="why">chwilowe przeciążenie pola (np. 3,7 kW): woda na makaron w 2 minuty. Używasz codziennie, kosztuje grosze.</span></div></li>
+    <li><span class="chip w">Warto</span><div><b>Timer z wyłączeniem dla każdego pola</b> — <span class="why">mleko na owsiankę wyłączy się samo. Jedna uratowana emaliowana rączka rocznie i już się zwrócił.</span></div></li>
+    <li><span class="chip w">Warto</span><div><b>Czujnik smażenia</b> (Bosch PerfectFry, Electrolux/AEG SenseFry) — <span class="why">utrzymuje zadaną temperaturę dna patelni zamiast „mocy 7". Koniec z przypalonym masłem i dymiącym olejem — jedna z niewielu „inteligentnych" funkcji, która naprawdę działa.</span></div></li>
+    <li><span class="chip w">Warto</span><div><b>Pauza / ochrona przed wytarciem</b> — <span class="why">jeden przycisk zamraża ustawienia, przecierasz płytę w trakcie gotowania bez rozregulowania pól.</span></div></li>
+    <li><span class="chip w">Warto</span><div><b>Podtrzymanie ciepła (~42/70/94°C)</b> — <span class="why">sos czeka na makaron bez przywierania. Prosta funkcja, duża wygoda.</span></div></li>
+    <li><span class="chip z">To zależy</span><div><b>Płyta z wbudowanym okapem (downdraft)</b> — <span class="why">Bora, Elica NikolaTesla, Bosch/Siemens combi, Samsung Extractor. Genialne nad wyspą i w domach z rekuperacją (brak komina). Ale: 6–20 tys. zł, zabiera szafkę pod płytą i wymaga dyscypliny filtrów. Jeśli masz ścianę i komin — zwykły okap zrobi to samo za ⅓ ceny.</span></div></li>
+    <li><span class="chip z">To zależy</span><div><b>Pełna powierzchnia indukcyjna</b> (Gaggenau, Thermador Freedom, De Dietrich) — <span class="why">stawiasz garnki gdziekolwiek, płyta sama je znajduje. Luksus z prawdziwą wartością użytkową — ale dopłata rzędu kilkunastu tysięcy.</span></div></li>
+    <li><span class="chip z">To zależy</span><div><b>Sonda temperatury do garnka</b> (AEG SensePro) — <span class="why">bezprzewodowy termometr w zestawie: sous-vide w garnku bez dodatkowych urządzeń. Świetne dla ambitnych kucharzy, zbędne dla reszty.</span></div></li>
+    <li><span class="chip b">Bajer</span><div><b>Wi-Fi w płycie</b> — <span class="why">nie da się gotować zdalnie (i dobrze — bezpieczeństwo). Jedyny realny pożytek to sprzężenie z okapem, a to działa też bez chmury (np. po podczerwieni).</span></div></li>
+    <li><span class="chip b">Bajer</span><div><b>Kolorowy ekran z przepisami na płycie</b> — <span class="why">przepisy czytasz z telefonu, a ekran w strefie tłuszczu i zalań to dodatkowy punkt awarii za dopłatą.</span></div></li>
+    <li><span class="chip b">Bajer</span><div><b>„Inteligentne garnki" w ekosystemie producenta</b> (np. Miele M Sense) — <span class="why">technologicznie ciekawe, ale wiążą Cię z jednym systemem i cennikiem naczyń. Poczekaj, aż dojrzeje.</span></div></li>
+  </ul>
+
+  <aside class="box trap"><b class="t">🪤 Pułapka nr 1: blok z jedną fazą</b><p>W starszych blokach do kuchni dochodzi często tylko 230 V z bezpiecznikiem 16–20 A. Płyta 7,4 kW bez funkcji ograniczenia mocy będzie wybijać korki przy dwóch polach naraz. Przed zakupem: sprawdź instalację (elektryk, ~200–300 zł) i szukaj w instrukcji płyty frazy „ograniczenie mocy przyłączeniowej". Większość Boschów, Electroluxów i Amik to ma — ale nie wszystkie modele.</p></aside>
+
+  <aside class="box pro"><b class="t">✅ Test z masłem</b><p>W sklepie nie sprawdzisz najważniejszego — ale w domu (14 dni zwrotu w e-sklepie!) tak: rozpuść masło na poziomie 2–3. Dobra płyta topi je powoli i równo. Słaba: masło skwierczy falami — to pulsowanie mocy (PWM). Masz prawo zwrotu, skorzystaj z niego świadomie.</p></aside>
+
+  <details class="deep"><summary><span class="pre">Dla dociekliwych</span>Dlaczego indukcja buczy i co z tym zrobić</summary><div class="body">
+    <p>Cewka pod szybą pracuje z częstotliwością 20–100 kHz. Gdy dno garnka jest cienkie lub wielowarstwowe (aluminium + nakładka ferro), warstwy wibrują jak membrana głośnika — stąd brzęczenie i gwizd, najgłośniejsze na boosterze. Drugi dźwięk to wentylator chłodzący falowniki — słyszalny także chwilę po gotowaniu.</p>
+    <p><strong>Co pomaga:</strong> ciężkie garnki z grubym, jednolitym dnem (żeliwo milczy jak zaklęte), gotowanie na 80% mocy zamiast boostera, lepsza płyta z porządniejszymi falownikami. <strong>Co nie pomaga:</strong> reklamacja — producenci uznają buczenie za cechę technologii, nie wadę.</p>
+    <p>Dwa pola pracujące blisko siebie na podobnych częstotliwościach potrafią też generować słyszalny dźwięk różnicowy (interferencję) — lepsze płyty synchronizują częstotliwości pól, tanie nie.</p>
+  </div></details>
+
+  <details class="deep"><summary><span class="pre">Dla dociekliwych</span>A może jednak gaz?</summary><div class="body">
+    <p>Gaz ma trzy realne przewagi: działa przy awarii prądu, daje natychmiastową wizualną kontrolę płomienia i współpracuje z wokiem (płomień obejmuje kuliste dno). Jeśli to Twój świat: szukaj <strong>żeliwnych rusztów</strong> (emaliowane stalowe wyginają się), <strong>palnika wok z podwójną/potrójną koroną</strong>, zapalarki w pokrętle i zabezpieczenia przeciwwypływowego (termopara — dziś standard). „Gaz pod szkłem" wygląda świetnie, ale czyszczenie wcale nie jest łatwiejsze niż emalii.</p>
+    <p>Koszt energii? Gaz jest tańszy za kWh, ale jego sprawność (40–55%) zjada przewagę — realnie wychodzi podobnie do indukcji na G11, a na taryfie nocnej G12 indukcja bywa tańsza. Decyduj stylem gotowania, nie rachunkiem.</p>
+  </div></details>
+
+  <h3>Ile wydać</h3>
+  <div class="tiers">
+    <div class="tier"><i>Solidna baza</i><b>1 500–2 500 zł</b><p>Porządna indukcja znanej marki (Bosch Serie 4, Electrolux, Amica z wyższej półki): booster, timery, często strefa bridge. Bez fajerwerków, ale gotuje świetnie.</p></div>
+    <div class="tier hot"><i>Komfort</i><b>3 000–5 000 zł</b><p>Suwak na każde pole, strefa flex, czujnik smażenia, lepsze falowniki (mniej kompromisów mocy), cichsza praca. Tu mieszka najlepszy stosunek ceny do codziennej radości.</p></div>
+    <div class="tier"><i>Premium z sensem</i><b>6 000–20 000+ zł</b><p>Płyta z okapem (Bora, Elica) dla wyspy, pełna powierzchnia (Gaggenau) dla entuzjastów. Płacisz za architekturę kuchni, nie tylko za gotowanie.</p></div>
+  </div>
+</section>
+
+<section class="sec" id="piekarnik">
+  <header class="sec-head">
+    <span class="sec-no">03</span>
+    <div>
+      <p class="sec-kicker">Sprzęt po sprzęcie</p>
+      <h2>Piekarnik</h2>
+      <p class="lead">Paradoks piekarnika: to sprzęt, przy którym najłatwiej przepłacić — bo używamy go rzadziej, niż nam się wydaje, a producenci właśnie tu upychają najwięcej „inteligencji". Średnia półka robi dziś 95% tego, co premium. Z dwoma wyjątkami, o których za chwilę.</p>
+    </div>
+  </header>
+
+  <h3>Czyszczenie — pierwsza decyzja, nie ostatnia</h3>
+  <p>To najważniejszy wybór przy piekarniku, bo decyduje o tym, czy za 3 lata będziesz klęczeć z drucianką w środku. Hierarchia jest prosta:</p>
+  <ul class="vlist">
+    <li><span class="chip w">Warto</span><div><b>Pyroliza</b> — <span class="why">piekarnik rozgrzewa się do ~480°C i wypala każdy brud na popiół, który ścierasz wilgotną szmatką. Koszt cyklu: 2,5–5 kWh, czyli 3–5 zł raz na 4–8 tygodni. Jedyne „samoczyszczenie", które naprawdę czyści. Dopłata 300–800 zł zwraca się w godzinach życia.</span></div></li>
+    <li><span class="chip z">To zależy</span><div><b>Czyszczenie katalityczne</b> — <span class="why">porowate wkłady pochłaniają część tłuszczu z bocznych ścian (i tylko ich). Dno i szybę myjesz sam, wkłady z czasem się zużywają. Lepsze niż nic, ale to nie jest „samoczyszczący piekarnik", cokolwiek mówi ulotka.</span></div></li>
+    <li><span class="chip b">Bajer</span><div><b>Hydroliza / czyszczenie parowe</b> (aquaClean, SteamClean itp.) — <span class="why">wlewasz szklankę wody, piekarnik ją odparowuje w 100°C i… brud „się namacza". To funkcja „nalej wody do zimnego piekarnika" sprzedawana jako technologia. Nie dopłacaj.</span></div></li>
+  </ul>
+
+  <h3>Na co patrzeć <span class="tag">tabela parametrów</span></h3>
+  <div class="tablewrap"><table class="spec">
+    <thead><tr><th>Parametr</th><th>Dlaczego ważny</th><th>Celuj w</th></tr></thead>
+    <tbody>
+      <tr><td>Termoobieg z grzałką pierścieniową</td><td>Wentylator + własna grzałka wokół niego (w nazwach: „4D", „multiflow", „hot air") grzeje równomiernie na 2–3 poziomach naraz. Tani „termoobieg" bez pierścienia to tylko wiatrak mieszający powietrze z grzałek góra/dół.</td><td>grzałka pierścieniowa</td></tr>
+      <tr><td>Sonda temperatury</td><td>Wbijasz w pieczeń, ustawiasz 62°C, piekarnik kończy sam. Różnica między „chyba gotowe" a perfekcyjnym różowym środkiem — co tydzień.</td><td>w zestawie, najlepiej z auto-stop</td></tr>
+      <tr><td>Wspomaganie parą</td><td>Trzy światy: (1) nawilżanie — szklanka wody, zawór pary; (2) kombi z zbiornikiem i programami %; (3) pełny combi-steam. Poziom 1 kosztuje grosze i już robi chleb z chrupiącą skórką.</td><td>min. poziom 1 (np. SteamBake/AddSteam)</td></tr>
+      <tr><td>Prowadnice teleskopowe</td><td>Blacha wyjeżdża do Ciebie zamiast balansowania brytfanną nad progiem. Bezpieczeństwo + wygoda. Uwaga: do pyrolizy potrzebne wersje pyrolityczne (droższe) albo wyjmowanie.</td><td>min. 1 poziom teleskopowy</td></tr>
+      <tr><td>Drzwi i szyby</td><td>Potrójna/poczwórna szyba = zimne drzwi (dzieci!) i mniejsze straty. Pełna wewnętrzna tafla szkła = mycie jednym ruchem. Soft-close po prostu cieszy.</td><td>3–4 szyby, demontowalne</td></tr>
+      <tr><td>Klasa energetyczna</td><td>Piekarniki mają wciąż STARĄ skalę (A+++–G, rewizja UE w toku). Przy 2–4 pieczeniach tygodniowo różnica A+ vs A to ~20–40 zł rocznie. Nie przepłacaj za literkę — patrz zasada nr 3.</td><td>A+ wystarczy</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Technologie i funkcje — werdykty</h3>
+  <ul class="vlist">
+    <li><span class="chip w">Warto</span><div><b>Pyroliza</b> — <span class="why">patrz wyżej. Numer jeden tej kategorii.</span></div></li>
+    <li><span class="chip w">Warto</span><div><b>Sonda termiczna</b> — <span class="why">najtańszy upgrade jakości pieczenia mięs i chleba.</span></div></li>
+    <li><span class="chip w">Warto</span><div><b>Dodatek pary (poziom 1–2)</b> — <span class="why">chleb, odpiekanie bułek, soczyste pieczenie — za dopłatą rzędu 200–500 zł.</span></div></li>
+    <li><span class="chip z">To zależy</span><div><b>Pełny piekarnik parowy (combi-steam)</b> — <span class="why">Miele, AEG SteamPro, V-ZUG: para 100% + kombinacje z termoobiegiem. Warzywa, ryby, odgrzewanie jak świeże — dla osób, które naprawdę gotują, to przeskok jak z ceramiki na indukcję. Ale kosztuje 6–15 tys. i wymaga nauki. Kupuj świadomie, nie aspiracyjnie.</span></div></li>
+    <li><span class="chip z">To zależy</span><div><b>Kompakt 45 cm z mikrofalą</b> — <span class="why">piekarnik + mikrofala w jednej niszy — świetne w małych kuchniach i jako drugi piekarnik. Kompromis: mniejsza komora, droższa naprawa (dwie technologie w jednym).</span></div></li>
+    <li><span class="chip z">To zależy</span><div><b>Wi-Fi / zdalny start</b> — <span class="why">nagrzanie piekarnika w drodze z pracy to jedyny sensowny scenariusz. Miło mieć, głupio dopłacać.</span></div></li>
+    <li><span class="chip z">To zależy</span><div><b>Szuflada grzewcza / próżniowa</b> — <span class="why">grzewcza: podgrzewanie talerzy i wyrastanie ciasta, głównie wypełnia estetycznie niszę pod kompaktem. Próżniowa (vacuum): marynowanie i sous-vide dla pasjonatów — 2–6 tys. zł.</span></div></li>
+    <li><span class="chip b">Bajer</span><div><b>„Air fry" jako powód zakupu</b> — <span class="why">to intensywny termoobieg + perforowana blacha. Każdy dobry piekarnik z grzałką pierścieniową zrobi to samo — blachę perforowaną dokupisz za 50–100 zł. Nalepka „AirFry" na froncie nie grzeje.</span></div></li>
+    <li><span class="chip b">Bajer</span><div><b>Kamera w komorze + „AI rozpoznawanie potraw"</b> — <span class="why">(Samsung, Hisense, Miele SmartView ID) kamera pokazuje to, co widzisz przez szybę, a AI „rozpoznaje" kurczaka, którego sam włożyłeś. Technologia z 2026, wartość z przyszłości — na razie płacisz za beta-testy.</span></div></li>
+    <li><span class="chip b">Bajer</span><div><b>50+ programów automatycznych</b> — <span class="why">po miesiącu używasz trzech: termoobieg, góra-dół, grill. Reszta to menu, przez które się przeklikujesz.</span></div></li>
+  </ul>
+
+  <aside class="box trap"><b class="t">🪤 Pułapka: pyroliza a wyposażenie</b><p>Przed cyklem pyrolizy musisz wyjąć wszystko, co nie jest pyrolityczne: zwykłe prowadnice teleskopowe, blachy, a czasem nawet boczne drabinki. Sprawdź w specyfikacji, czy prowadnice są „pyro-proof" — inaczej kupujesz wygodę, którą sam sobie co miesiąc demontujesz.</p></aside>
+
+  <aside class="box pro"><b class="t">✅ Montuj na wysokości</b><p>Jeśli projektujesz kuchnię od zera: piekarnik w słupku na wysokości klatki piersiowej to jedna z najlepszych decyzji ergonomicznych w ogóle — zero schylania z gorącą brytfanną, pełna kontrola przez szybę. Koszt: jedna szafka. Wartość: plecy przez 20 lat.</p></aside>
+
+  <details class="deep"><summary><span class="pre">Dla dociekliwych</span>Jak naprawdę działa pyroliza (i czemu nie niszczy piekarnika)</summary><div class="body">
+    <p>W ~480°C związki organiczne (tłuszcz, cukry, białka) ulegają rozkładowi termicznemu — pirolizie właśnie — do lotnych gazów i czystego węgla, który utlenia się do CO₂. Zostaje mineralny popiół. Piekarnik pyrolityczny jest do tego <strong>zbudowany</strong>: gęstsza izolacja, blokada drzwi powyżej ~300°C, odporniejsza emalia i elektronika odsunięta od komory. Stąd ciekawostka: piekarniki z pyrolizą bywają lepiej izolowane także przy zwykłym pieczeniu.</p>
+    <p>Zapach przy pierwszych cyklach to wypalające się resztki — wietrz kuchnię i wynieś ptaki z pomieszczenia (serio: opary PTFE i spalenizny są dla ptaków toksyczne).</p>
+  </div></details>
+
+  <details class="deep"><summary><span class="pre">Dla dociekliwych</span>Para w piekarniku — fizyka soczystości</summary><div class="body">
+    <p>Wilgotne powietrze przewodzi ciepło lepiej niż suche, a kondensująca na zimnym cieście para oddaje ciepło utajone — dlatego chleb w parze „wybucha" w piecu (oven spring), zanim skórka zdąży stwardnieć. Przy warzywach para w 100°C gotuje bez wypłukiwania witamin do wody. Pełny combi-steam dokłada precyzyjną kontrolę wilgotności (np. 60°C + 100% pary = sous-vide bez woreczków, regeneracja wczorajszego obiadu jak świeżego).</p>
+  </div></details>
+
+  <h3>Ile wydać</h3>
+  <div class="tiers">
+    <div class="tier"><i>Solidna baza</i><b>1 800–2 800 zł</b><p>Termoobieg z pierścieniem, porządna emalia, soft-close. Czyszczenie ręczne albo katalityczne. Piecze tak samo dobrze jak drożsi kuzyni.</p></div>
+    <div class="tier hot"><i>Komfort</i><b>3 000–5 000 zł</b><p>Pyroliza + sonda + dodatek pary + teleskopy. Ten zestaw zamyka temat piekarnika na 15 lat. Bosch Serie 6/8, Electrolux 700/800, AEG — łap w promocji.</p></div>
+    <div class="tier"><i>Premium z sensem</i><b>6 000–15 000 zł</b><p>Pełny combi-steam (AEG SteamPro, Miele DGC) albo Neff z chowanymi drzwiami Slide&amp;Hide. Tylko jeśli wiesz, po co — wtedy warte każdej złotówki.</p></div>
+  </div>
+</section>
+
+<section class="sec" id="lodowka">
+  <header class="sec-head">
+    <span class="sec-no">04</span>
+    <div>
+      <p class="sec-kicker">Sprzęt po sprzęcie</p>
+      <h2>Lodówka</h2>
+      <p class="lead">Jedyny sprzęt w domu, który pracuje 24 godziny na dobę przez 15 lat. Dlatego tu — i właściwie tylko tu — klasa energetyczna, kompresor i kultura pracy są ważniejsze niż wszystko inne. A najbardziej niedoceniana funkcja na rynku kosztuje mniej niż ekran w drzwiach i wydłuża życie jedzenia trzykrotnie.</p>
+    </div>
+  </header>
+
+  <h3>Na co patrzeć <span class="tag">tabela parametrów</span></h3>
+  <div class="tablewrap"><table class="spec">
+    <thead><tr><th>Parametr</th><th>Dlaczego ważny</th><th>Celuj w</th></tr></thead>
+    <tbody>
+      <tr><td>Kompresor inwerterowy</td><td>Płynnie zmienia obroty zamiast trybu start–stop: cichszy, stabilniejsza temperatura, mniejsze zużycie, dłuższe życie. Producenci dają na nie nierzadko 10 lat gwarancji — to mówi wszystko o trwałości.</td><td>inwerter, gwarancja 10 lat</td></tr>
+      <tr><td>Hałas</td><td>Lodówka w aneksie gra nocą pierwsze skrzypce. 35–37 dB(A) — szept, 38–40 — słyszalna w ciszy, 42+ — będzie Cię irytować. Uwaga: +10 dB to subiektywnie dwa razy głośniej.</td><td>≤38 dB(A) do aneksu</td></tr>
+      <tr><td>Klasa energetyczna</td><td>Lodówki mają już NOWĄ skalę A–G (od 2021). Różnica między A (~110 kWh/rok) a E (~270 kWh/rok) to ~160 zł rocznie i ~1 600 zł przez dekadę — policz w rozdziale 10, czy dopłata się broni.</td><td>C/D — sweet spot ceny do zużycia</td></tr>
+      <tr><td>No Frost</td><td>Wymuszony obieg suchego powietrza = zero szronu, koniec rozmrażania zamrażarki. Total No Frost obejmuje też chłodziarkę. Minus: lekko wysusza nieosłonięte produkty — rozwiązaniem są strefy świeżości, nie rezygnacja z No Frost.</td><td>Total No Frost</td></tr>
+      <tr><td>Strefa świeżości ~0°C</td><td>Szuflada z temperaturą bliską 0°C i kontrolą wilgotności: mięso i ryby świeże 2–3× dłużej, sałata chrupka po dwóch tygodniach. Liebherr BioFresh to klasa sama w sobie; Bosch VitaFresh, Samsung, LG mają swoje wersje.</td><td>min. 1 szuflada 0°C z regulacją wilgotności</td></tr>
+      <tr><td>Pojemność i wymiary</td><td>Para: 250–300 l łącznie; rodzina 2+2: 350–450 l. Uwaga na głębokość: side-by-side i french door mają zwykle 70+ cm — wystają z linii szafek 60 cm.</td><td>netto, nie brutto; zmierz niszę</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Technologie i funkcje — werdykty</h3>
+  <ul class="vlist">
+    <li><span class="chip w">Warto</span><div><b>Kompresor inwerterowy</b> — <span class="why">fundament. Cichy, trwały, oszczędny — od średniej półki to już standard, ale sprawdź.</span></div></li>
+    <li><span class="chip w">Warto</span><div><b>Strefa świeżości 0°C</b> — <span class="why">najlepsza dopłata w całej kategorii: mniej wyrzucanego jedzenia tydzień w tydzień. Zwraca się szybciej niż jakakolwiek klasa energetyczna.</span></div></li>
+    <li><span class="chip w">Warto</span><div><b>Total No Frost</b> — <span class="why">rozmrażanie zamrażarki to rytuał, za którym nikt nie zatęskni.</span></div></li>
+    <li><span class="chip w">Warto</span><div><b>Drobiazgi, które robią robotę</b> — <span class="why">alarm otwartych drzwi, super-chłodzenie/mrożenie z auto-wyłączeniem (po dużych zakupach), składana/dzielona półka (wysokie garnki), oświetlenie LED z boku (nie zasłaniane przez produkty), przekładane drzwi.</span></div></li>
+    <li><span class="chip z">To zależy</span><div><b>French door / side-by-side</b> — <span class="why">pojemność i wygoda szuflad zamrażarki — realne zalety dla dużej rodziny. Ale: głębokość, cena, a kostkarka i dyspenser to statystycznie najczęściej psujące się elementy tej kategorii. Kupuj dla pojemności, nie dla wyglądu amerykańskiego serialu.</span></div></li>
+    <li><span class="chip z">To zależy</span><div><b>Kostkarka z podłączeniem do wody</b> — <span class="why">jeśli lód to Twój styl życia — świetna. Wymaga przyłącza wody (planuj przy remoncie!) i filtrów. Wersje ze zbiornikiem = ciągłe dolewanie i mycie zbiornika.</span></div></li>
+    <li><span class="chip z">To zależy</span><div><b>Lodówka do zabudowy</b> — <span class="why">wygląd bez kompromisów vs. fizyka bez litości: mniejsza pojemność w tej samej niszy, gorsza wentylacja sprężarki (krótsze życie), droższy zakup i serwis. Świadomy wybór estetyczny — nie „oczywisty standard".</span></div></li>
+    <li><span class="chip b">Bajer</span><div><b>Ekran-tablet w drzwiach</b> (Samsung Family Hub i podobne) — <span class="why">dopłacasz kilka tysięcy za tablet, który zestarzeje się w 4 lata, przyklejony do lodówki na 15 lat. Notatki? Magnes i kartka nie wymagają aktualizacji firmware.</span></div></li>
+    <li><span class="chip b">Bajer</span><div><b>Kamery wewnętrzne + AI rozpoznawanie produktów</b> — <span class="why">(także Miele FoodView) „sprawdź zawartość lodówki ze sklepu" zakłada, że kamera widzi przez słoiki i folię. Nie widzi. Lista zakupów w telefonie: niezawodna od 2009.</span></div></li>
+    <li><span class="chip b">Bajer</span><div><b>„Jonizacja", „nano-srebro", „antybakteryjne powłoki"</b> — <span class="why">mikrobiologia w lodówce to temperatura i czystość półek, nie magiczne jony. Marketingowa posypka.</span></div></li>
+  </ul>
+
+  <aside class="box trap"><b class="t">🪤 Pułapka: pojemność brutto vs netto</b><p>Producenci chwalą się pojemnością brutto; No Frost, kanały powietrzne i kostkarka potrafią zjeść 30–60 litrów. Porównuj wyłącznie <strong>netto</strong> z karty produktu (etykieta EPREL podaje uczciwie). I drugi klasyk: drzwi lodówki muszą się otwierać o pełne 90°+ przy ścianie, inaczej szuflady nie wyjadą — sprawdź zawiasy i odległość od ściany przed zakupem, nie po.</p></aside>
+
+  <aside class="box pro"><b class="t">✅ Reguła zakupowa</b><p>Wybierz pojemność i typ → odfiltruj wszystko głośniejsze niż 38 dB i bez inwertera → z tego, co zostało, weź model ze strefą 0°C w klasie C/D. Tak skonfigurowana lodówka za 3–4 tys. zł serwuje 90% doświadczenia modeli za 8 tys.</p></aside>
+
+  <details class="deep"><summary><span class="pre">Dla dociekliwych</span>Czemu No Frost wysusza — i czemu strefa 0°C to fizyka, nie marketing</summary><div class="body">
+    <p>No Frost działa jak klimatyzacja: powietrze przechodzi przez parownik schowany za ścianką, gdzie wilgoć wymarza na lamelach (i jest cyklicznie roztapiana grzałką do tacki — stąd „no frost" w komorze). Suche powietrze krążące po komorze odbiera wilgoć wszystkiemu, co nieosłonięte — stąd zwiędła rukola na otwartym talerzu.</p>
+    <p>Strefa świeżości odwraca tę fizykę: zamknięta szuflada z własnym mikroklimatem trzyma ~0°C (tuż nad punktem zamarzania — metabolizm bakterii i enzymów zwalnia kilkukrotnie względem +5°C) oraz wysoką wilgotność dla warzyw (suwak zamyka perforację) lub niską dla mięsa. To nie gadżet — to kontrolowane spowolnienie psucia o dekady badań nad przechowalnictwem.</p>
+  </div></details>
+
+  <h3>Ile wydać</h3>
+  <div class="tiers">
+    <div class="tier"><i>Solidna baza</i><b>2 000–3 200 zł</b><p>Kombi 60 cm, inwerter, Total No Frost, klasa D–E, ~39 dB. Beko, Electrolux, LG, Samsung — rzetelne chłodzenie bez historii.</p></div>
+    <div class="tier hot"><i>Komfort</i><b>3 500–6 000 zł</b><p>To samo + strefa 0°C z prawdziwego zdarzenia, ≤38 dB, klasa C/D, metalowe akcenty zamiast trzeszczącego plastiku. Bosch/Samsung/LG wyższe serie.</p></div>
+    <div class="tier"><i>Premium z sensem</i><b>6 500–12 000+ zł</b><p>Liebherr z BioFresh — punkt odniesienia całej branży chłodniczej. Albo french door XXL, jeśli rodzina je więcej, niż lodówka mieści.</p></div>
+  </div>
+</section>
+
+<section class="sec" id="zmywarka">
+  <header class="sec-head">
+    <span class="sec-no">05</span>
+    <div>
+      <p class="sec-kicker">Sprzęt po sprzęcie</p>
+      <h2>Zmywarka</h2>
+      <p class="lead">Sprzęt o najwyższym zwrocie ze szczęścia na złotówkę w całej kuchni — odzyskuje pół godziny dziennie. Mycie mają dziś opanowane wszyscy. Różnice, za które warto płacić, kryją się w trzech rzeczach: <mark>suszeniu, ciszy i koszach</mark>.</p>
+    </div>
+  </header>
+
+  <h3>60 czy 45 cm? Zwykle 60</h3>
+  <p>Intuicja podpowiada „mieszkam sam(a), wystarczy 45". Praktyka: do 60-tki wchodzą garnki, blachy i deska, a włączasz ją po prostu rzadziej. Zmywarka 45 cm ma sens tylko wtedy, gdy w zabudowie fizycznie nie ma miejsca. Zużycie wody? Nowoczesna 60-tka w trybie eco bierze ~9,5 litra — mniej niż dwie minuty mycia ręcznego pod bieżącą wodą.</p>
+
+  <h3>Suszenie — tu się dzieli rynek</h3>
+  <ul class="vlist">
+    <li><span class="chip w">Warto</span><div><b>Zeolit</b> (Bosch/Siemens PerfectDry) — <span class="why">minerał w komorze pochłania wilgoć i oddaje ciepło — suszy nawet plastikowe pudełka, bez dodatkowego prądu, sam regeneruje się w kolejnym cyklu na zawsze. Najlepsze suszenie na rynku.</span></div></li>
+    <li><span class="chip w">Warto</span><div><b>Auto-otwieranie drzwi</b> (AEG AirDry, Bosch, Electrolux i inni) — <span class="why">drzwi uchylają się same pod koniec, para ucieka, naczynia doschną naturalnie. Prosty mechanizm, świetny efekt, niska dopłata — minimum, którego należy wymagać.</span></div></li>
+    <li><span class="chip b">Bajer</span><div><b>Zwykłe suszenie kondensacyjne sprzedawane jako „extra dry"</b> — <span class="why">fizyki nie oszukasz: plastik nie magazynuje ciepła, więc z kondensacyjnego wychodzi mokry. Programy „extra suszenie" tylko wydłużają cykl.</span></div></li>
+  </ul>
+
+  <h3>Na co patrzeć <span class="tag">tabela parametrów</span></h3>
+  <div class="tablewrap"><table class="spec">
+    <thead><tr><th>Parametr</th><th>Dlaczego ważny</th><th>Celuj w</th></tr></thead>
+    <tbody>
+      <tr><td>Hałas</td><td>Zmywarka chodzi, gdy Ty żyjesz obok. W kuchni otwartej na salon 42 dB to granica komfortu rozmowy; 44–46 dB jest OK za zamkniętymi drzwiami; premium schodzi do 39–41.</td><td>≤42 dB przy aneksie</td></tr>
+      <tr><td>Program AUTO z czujnikiem</td><td>Czujnik mętności wody dobiera temperaturę, czas i płukania do realnego brudu. W praktyce zastępuje 8 programów z panelu — włączasz AUTO albo ECO i tyle.</td><td>czujnik mętności (aqua sensor)</td></tr>
+      <tr><td>Kosze</td><td>Regulacja wysokości górnego kosza (nawet pod załadunkiem), składane kolce, uchwyty na kieliszki. To z koszami obcujesz dwa razy dziennie — w sklepie fizycznie powyciągaj i poskładaj.</td><td>metalowe prowadnice, pełna regulacja</td></tr>
+      <tr><td>Trzecia szuflada vs koszyk</td><td>Płaska szuflada na sztućce u góry uwalnia miejsce w dolnym koszu, ale obniża górny kosz i bywa ciasna dla chochli. Koszyk klasyczny zjada miejsce, za to wkładasz szybciej. Kwestia preferencji — wybierz świadomie.</td><td>przetestuj na żywo w sklepie</td></tr>
+      <tr><td>Zabezpieczenie przed zalaniem</td><td>Pełny Aquastop (zawór na wężu + wanna z pływakiem) odcina wodę przy awarii. Jedna szkoda zalaniowa u sąsiada z dołu kosztuje więcej niż dziesięć zmywarek.</td><td>pełny Aquastop, nie sam pływak</td></tr>
+      <tr><td>Zużycie (etykieta)</td><td>Nowa skala A–G; eco ~0,75–0,95 kWh i 9–10,5 l na cykl. Przy 5 cyklach tygodniowo różnice klas to kilkadziesiąt zł rocznie — ważne, ale mniej niż suszenie i cisza.</td><td>C/D wystarczy, nie przepłacaj za B</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Technologie i funkcje — werdykty</h3>
+  <ul class="vlist">
+    <li><span class="chip w">Warto</span><div><b>Cisza ≤42 dB</b> — <span class="why">w otwartej kuchni to różnica cywilizacyjna; zmywarka przestaje istnieć jako dźwięk.</span></div></li>
+    <li><span class="chip w">Warto</span><div><b>Opóźniony start / programowanie godziny</b> — <span class="why">zwykły guzik „start za 6 h" + taryfa G12 = zmywanie po 0,60 zł/kWh zamiast 1,02. Darmowa oszczędność co noc, zero chmury.</span></div></li>
+    <li><span class="chip z">To zależy</span><div><b>Automatyczne dozowanie detergentu</b> (Miele PowerDisk, AutoDos u innych) — <span class="why">precyzyjnie dozuje żel/granulat na ~20–30 cykli — realna wygoda, ale wiąże Cię z konkretnym (droższym) środkiem. Dla większości tabletka all-in-one robi to samo taniej.</span></div></li>
+    <li><span class="chip z">To zależy</span><div><b>Wi-Fi</b> — <span class="why">zdalny start pod fotowoltaikę/taryfy i powiadomienie „brak soli" — to akurat jeden z sensowniejszych przypadków smart AGD. Ale guzik opóźnienia daje 90% korzyści bez aplikacji.</span></div></li>
+    <li><span class="chip z">To zależy</span><div><b>Miele za dwukrotność ceny</b> — <span class="why">deklarowane testy na 20 lat pracy, kultura wykonania, serwis. Jeśli to mieszkanie „na zawsze" — rachunek z TCO wychodzi na plus. Jeśli horyzont to 5–8 lat — Bosch/Siemens Serie 4–6 wystarczy z zapasem.</span></div></li>
+    <li><span class="chip b">Bajer</span><div><b>Program „60 minut" jako argument zakupowy</b> — <span class="why">krótko ≠ oszczędnie: szybkie programy grzeją mocniej i biorą ~2× więcej prądu. ECO trwa 3–4 h, bo niska temperatura + enzymy + czas = minimum energii. To cecha, nie wada.</span></div></li>
+    <li><span class="chip b">Bajer</span><div><b>Przycisk „połowa załadunku"</b> — <span class="why">relikt: program AUTO z czujnikiem i tak dostosuje wodę i czas do zawartości.</span></div></li>
+    <li><span class="chip b">Bajer</span><div><b>Wewnętrzne oświetlenie LED</b> — <span class="why">pięknie wygląda w salonie sprzedaży. W domu otwierasz, wyjmujesz, zamykasz.</span></div></li>
+  </ul>
+
+  <aside class="box trap"><b class="t">🪤 Pułapka: tabletki „all-in-one" a twarda woda</b><p>W większości Polski woda jest twarda. Tabletki „3w1/10w1" zawierają sól i nabłyszczacz, ale przy twardej wodzie to za mało — kamień osiada na grzałce i szybach. Ustaw twardość w zmywarce (instrukcja + pasek testowy albo dane z wodociągów) i <strong>mimo tabletek</strong> sypnij sól do zasobnika. Szklanki przestaną matowieć, grzałka pożyje dłużej.</p></aside>
+
+  <aside class="box pro"><b class="t">✅ Nie płucz naczyń przed włożeniem</b><p>Zeskrob resztki i tyle. Enzymy w detergencie potrzebują „się czegoś trzymać" — na wypłukanych talerzach czujnik mętności widzi czystą wodę i skraca mycie, a enzymy nie mają substratu. Płuczesz = zużywasz wodę dwa razy i myjesz gorzej.</p></aside>
+
+  <details class="deep"><summary><span class="pre">Dla dociekliwych</span>Zeolit — minerał, który suszy za darmo</summary><div class="body">
+    <p>Zeolity to glinokrzemiany o strukturze gąbki molekularnej: 1 gram ma setki metrów kwadratowych powierzchni wewnętrznej. Adsorpcja wody na tej powierzchni jest egzotermiczna — zeolit łapie parę wodną i <strong>oddaje ciepło</strong>, które dosusza naczynia. W następnym cyklu gorące powietrze fazy mycia wyrzuca wodę z porów (desorpcja) i minerał jest gotowy na nowo. Zero części ruchomych, zero zużycia — ten sam wsad pracuje całe życie zmywarki. Termodynamika w służbie plastikowych pudełek.</p>
+  </div></details>
+
+  <h3>Ile wydać</h3>
+  <div class="tiers">
+    <div class="tier"><i>Solidna baza</i><b>1 800–2 500 zł</b><p>60 cm, auto-open dry, czujnik mętności, ~44 dB, pełny Aquastop. Beko, Electrolux, Bosch Serie 2/4 — myje i suszy uczciwie.</p></div>
+    <div class="tier hot"><i>Komfort</i><b>2 800–4 200 zł</b><p>Zeolit albo dopracowane AirDry, ≤42 dB, trzecia szuflada, lepsze kosze. Bosch/Siemens Serie 4–6, AEG 7000–8000. Zestaw na 12+ lat.</p></div>
+    <div class="tier"><i>Premium z sensem</i><b>5 000–8 000 zł</b><p>Miele G7000 z AutoDos: trwałość jako filozofia. Wybór „kupuję raz", nie „kupuję lepiej myjącą".</p></div>
+  </div>
+</section>
+
+<section class="sec" id="okap">
+  <header class="sec-head">
+    <span class="sec-no">06</span>
+    <div>
+      <p class="sec-kicker">Sprzęt po sprzęcie</p>
+      <h2>Okap</h2>
+      <p class="lead">Najbardziej zaniedbywany zakup w kuchni — wybierany na końcu, „do koloru frontów". Tymczasem to od niego zależy, czy po smażeniu ryby mieszkanie pachnie rybą przez trzy dni. Sekret dobrego okapu mieści się w jednym zdaniu: <mark>liczy się wydajność przy hałasie, który zniesiesz</mark>.</p>
+    </div>
+  </header>
+
+  <h3>Wyciąg czy pochłaniacz?</h3>
+  <p>Okap z wyrzutem na zewnątrz (wyciąg) zawsze będzie skuteczniejszy: usuwa parę, tłuszcz i zapach fizycznie poza dom. Pochłaniacz (recyrkulacja) przepuszcza powietrze przez filtr węglowy i oddaje je do kuchni — zatrzymuje zapachy w 60–80%, ale wilgoć zostaje w pomieszczeniu. Zasada: <strong>masz kanał wentylacyjny do dyspozycji → wyciąg; nie masz → porządna recyrkulacja</strong> (i wtedy nie oszczędzaj na filtrach).</p>
+
+  <aside class="box note"><b class="t">Dom z rekuperacją — przeczytaj zanim kupisz</b><p>W szczelnych domach z wentylacją mechaniczną okapu <strong>nie wolno</strong> podłączać do instalacji rekuperacji (tłuszcz zabija wymiennik), a wyciąg przez ścianę wymaga nawiewu kompensacyjnego — inaczej powstaje podciśnienie, które potrafi zaciągnąć spaliny z kominka czy kotła. Standardowe rozwiązanie: okap recyrkulacyjny z dobrym węglem albo wyrzut z czerpnią kompensacyjną zaprojektowaną przez wentylacyjnika. To temat na etap projektu domu, nie zakupów AGD.</p></aside>
+
+  <h3>Na co patrzeć <span class="tag">tabela parametrów</span></h3>
+  <div class="tablewrap"><table class="spec">
+    <thead><tr><th>Parametr</th><th>Dlaczego ważny</th><th>Celuj w</th></tr></thead>
+    <tbody>
+      <tr><td>Wydajność na 2–3 biegu</td><td>Reguła: kubatura kuchni × 10–12 wymian/h (np. 30 m³ → 300–360 m³/h) osiągana na biegu roboczym, nie maksymalnym. „Max 750 m³/h" przy 70 dB to parametr od pożaru, nie od kotleta.</td><td>kubatura × 10–12 na średnim biegu</td></tr>
+      <tr><td>Hałas na biegu roboczym</td><td>Okap pracuje, gdy stoisz pod nim i rozmawiasz. ≤55 dB na biegu 2–3 = komfort; 60+ = krzyczysz nad patelnią. Producenci podają dB dla max — szukaj wartości dla biegów niższych w karcie produktu.</td><td>≤55 dB przy biegu roboczym</td></tr>
+      <tr><td>Silnik</td><td>Bezszczotkowy (BLDC/EcoMotor): o połowę cichszy i kilkukrotnie oszczędniejszy od zwykłego, płynna regulacja. Jedna z najlepszych dopłat w kategorii.</td><td>silnik bezszczotkowy</td></tr>
+      <tr><td>Szerokość</td><td>Okap ≥ szerokość płyty; nad wyspą (brak ścian prowadzących opary) najlepiej szerszy o 10–30 cm. Okap 60 nad płytą 75 to dekoracja.</td><td>≥ płyta, wyspa: szerzej</td></tr>
+      <tr><td>Średnica kanału</td><td>150 mm to standard zdrowego przepływu. Redukcja do 125/100 mm dusi wydajność i podnosi hałas o kilka–kilkanaście dB — najczęstszy błąd montażowy w polskich kuchniach.</td><td>150 mm, gładka rura, łagodne kolana</td></tr>
+      <tr><td>Filtry</td><td>Aluminiowe przeciwtłuszczowe: do zmywarki raz w miesiącu. Węglowe (recyrkulacja): zwykłe wymieniasz co 3–6 mies. (50–150 zł), regenerowalne „long-life" odświeżasz w piekarniku przez lata.</td><td>alu do zmywarki + węgiel long-life</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Technologie i funkcje — werdykty</h3>
+  <ul class="vlist">
+    <li><span class="chip w">Warto</span><div><b>Silnik BLDC + niskie dB robocze</b> — <span class="why">jedyne dwie rzeczy, które czujesz przy każdym gotowaniu.</span></div></li>
+    <li><span class="chip w">Warto</span><div><b>Dobre oświetlenie LED 2700–4000 K</b> — <span class="why">światło okapu to główne światło robocze nad płytą; zimna sina dioda psuje wygląd jedzenia, kiepskie rozmieszczenie daje cień garnka na garnku.</span></div></li>
+    <li><span class="chip w">Warto</span><div><b>Filtry węglowe regenerowalne</b> — <span class="why">przy recyrkulacji oszczędzają setki złotych w cyklu życia.</span></div></li>
+    <li><span class="chip z">To zależy</span><div><b>Automatyka z płytą</b> (AEG/Electrolux Hob2Hood i podobne) — <span class="why">okap sam przyspiesza, gdy płyta grzeje mocniej. Miły komfort, jeśli kompletujesz sprzęty jednej marki; bez tego żyje się równie dobrze.</span></div></li>
+    <li><span class="chip z">To zależy</span><div><b>Silnik zewnętrzny (na dachu/elewacji)</b> — <span class="why">hałas zostaje za oknem — najcichsze rozwiązanie na rynku. Wymaga projektu i instalacji; sens przy budowie domu, nie remoncie bloku.</span></div></li>
+    <li><span class="chip z">To zależy</span><div><b>Okap sufitowy / w blacie (downdraft)</b> — <span class="why">architektura ponad wszystko: piękne, drogie, wymagające projektowania kanałów na etapie budowy. Patrz też: płyty z wbudowanym okapem w rozdziale 02.</span></div></li>
+    <li><span class="chip b">Bajer</span><div><b>Sterowanie gestami</b> — <span class="why">machanie ręką nad tłuszczem, żeby trafić w niewidzialny czujnik — przycisk jest szybszy za każdym razem.</span></div></li>
+    <li><span class="chip b">Bajer</span><div><b>Wi-Fi w okapie</b> — <span class="why">nie ma scenariusza, w którym chcesz włączyć okap, nie stojąc przy płycie.</span></div></li>
+    <li><span class="chip b">Bajer</span><div><b>Jonizator / „plazma" jako dopłata zdrowotna</b> — <span class="why">marketing zdrowia bez dowodów w warunkach domowych; bywa źródłem ozonu, którego w kuchni nie chcesz.</span></div></li>
+  </ul>
+
+  <aside class="box pro"><b class="t">✅ Montażowa świętość</b><p>Wysokość zawieszenia z instrukcji (typowo 50–65 cm nad indukcją, 65–75 nad gazem), kanał 150 mm bez redukcji, rura gładka (nie karbowany flex), maksymalnie dwa łagodne kolana. Te cztery rzeczy decydują o połowie realnej wydajności — najlepszy okap na zdławionym kanale działa jak najtańszy.</p></aside>
+
+  <h3>Ile wydać</h3>
+  <div class="tiers">
+    <div class="tier"><i>Solidna baza</i><b>700–1 500 zł</b><p>Przyzwoity kominowy/teleskopowy z aluminiowymi filtrami i sensowną wydajnością. Sprawdź dB na drugim biegu.</p></div>
+    <div class="tier hot"><i>Komfort</i><b>1 800–3 500 zł</b><p>Silnik BLDC, ≤55 dB roboczo, dobre LED, filtry long-life. Tu kupuje się ciszę — najlepsza inwestycja kategorii.</p></div>
+    <div class="tier"><i>Premium z sensem</i><b>4 000–10 000+ zł</b><p>Sufitowe, z silnikiem zewnętrznym, designerskie (Falmec, Elica) — gdy okap jest częścią architektury, nie dodatkiem.</p></div>
+  </div>
+</section>
+
+<section class="sec" id="mikrofala">
+  <header class="sec-head">
+    <span class="sec-no">07</span>
+    <div>
+      <p class="sec-kicker">Sprzęt po sprzęcie</p>
+      <h2>Mikrofalówka</h2>
+      <p class="lead">Kategoria, w której przepłacić najłatwiej, a zyskać najtrudniej. Dobra wiadomość: 500–900 zł kupuje dziś wszystko, czego mikrofala powinna umieć. Jedna technologia jest warta dopłaty — reszta to obudowa.</p>
+    </div>
+  </header>
+
+  <ul class="vlist">
+    <li><span class="chip w">Warto</span><div><b>Inwerter</b> (Panasonic i naśladowcy) — <span class="why">zwykła mikrofala „na 50% mocy" grzeje cyklami: pełna moc–przerwa–pełna moc, stąd ugotowane brzegi i zimny środek przy rozmrażaniu. Inwerter daje prawdziwe 50% ciągłej mocy — rozmraża mięso bez gotowania krawędzi. Jedyna technologia w tej kategorii warta szukania.</span></div></li>
+    <li><span class="chip w">Warto</span><div><b>Komora flatbed (bez talerza)</b> — <span class="why">fale rozprowadza antena pod spodem: większa użyteczna przestrzeń (prostokątne naczynia!), nic się nie blokuje przy obracaniu, czyszczenie jednym ruchem.</span></div></li>
+    <li><span class="chip z">To zależy</span><div><b>Zabudowa</b> — <span class="why">estetyka spójnej ściany szafek kosztuje: wersja do zabudowy + ramka potrafią podwoić cenę względem identycznej wolnostojącej. Świadoma dopłata do wyglądu.</span></div></li>
+    <li><span class="chip z">To zależy</span><div><b>Combi z grillem i termoobiegiem</b> — <span class="why">w kawalerce zastępuje piekarnik — sensowne. W pełnej kuchni z piekarnikiem to płacenie drugi raz za to samo.</span></div></li>
+    <li><span class="chip b">Bajer</span><div><b>„Sensor pary / AI auto-programy"</b> — <span class="why">czujnik wilgotności zgaduje gotowość potrawy ze zmienną skutecznością; 30 auto-programów obsługuje się gorzej niż pokrętło czasu.</span></div></li>
+  </ul>
+
+  <aside class="box pro"><b class="t">✅ Szybki wybór</b><p>Panasonic z inwerterem albo flatbed dowolnej rzetelnej marki, 800–1000 W, proste pokrętła — koniec researchu. Zaoszczędzone godziny przeznacz na wybór zmywarki, tam się bardziej opłaci.</p></aside>
+</section>
+
+<section class="sec" id="male-agd">
+  <header class="sec-head">
+    <span class="sec-no">08</span>
+    <div>
+      <p class="sec-kicker">Blat i szafki</p>
+      <h2>Małe AGD</h2>
+      <p class="lead">Tu rządzi jedna zasada: <mark>jedno urządzenie = jedna częsta potrzeba</mark>. Małe AGD kupione „bo fajne" kończy w szafce obok wyciskarki z poprzedniego postanowienia noworocznego. Kupione pod realny nawyk — pracuje codziennie i daje więcej radości na złotówkę niż cokolwiek z zabudowy.</p>
+    </div>
+  </header>
+
+  <h3>Ekspres do kawy — największy zwrot ze szczęścia w kuchni</h3>
+  <p>Jeśli pijesz 2+ kawy dziennie, ekspres to najważniejszy zakup AGD w ogóle — używasz go częściej niż płyty. Wybór ścieżki:</p>
+  <ul class="vlist">
+    <li><span class="chip w">Warto</span><div><b>Automat z młynkiem żarnowym</b> (1 800–4 500 zł) — <span class="why">guzik → kawa. DeLonghi i Siemens mają wyjmowany blok zaparzający (myjesz sam pod kranem), Jura — zamknięty (programy czyszczące + serwis). Krytyczne: codzienne płukanie systemu mleka, bo rury mleczne to siedlisko. Dla 90% domów to właściwy wybór.</span></div></li>
+    <li><span class="chip w">Warto</span><div><b>Przelew / dripper</b> (300–1 300 zł) — <span class="why">najlepsza czarna kawa w dużych ilościach: Moccamaster (legenda trwałości, części dostępne od dekad) albo zwykły dripper + czajnik z wylewką gooseneck. Tania ścieżka do świetnej kawy — pod warunkiem dobrego młynka.</span></div></li>
+    <li><span class="chip z">To zależy</span><div><b>Kolba (espresso manualne)</b> (1 500–6 000+ zł) — <span class="why">najlepsza kawa, jaką zrobisz w domu — i hobby, nie sprzęt. Wymaga nauki, wagi i przede wszystkim młynka za minimum 800–1 500 zł. Zasada baristów: <strong>młynek to 50% smaku</strong> — lepiej tani ekspres z dobrym młynkiem niż odwrotnie.</span></div></li>
+    <li><span class="chip b">Bajer</span><div><b>Kapsułki jako główny system</b> — <span class="why">wygoda tak, ale policz: 2 kawy dziennie × ~2,5 zł = ~1 800 zł rocznie za kawę średniej jakości (ziarno: 500–900 zł). Kapsułkowiec za 200 zł to najdroższy ekspres w tym zestawieniu — koszt ukryto w nabojach.</span></div></li>
+  </ul>
+
+  <h3>Reszta blatu — szybkie werdykty</h3>
+  <ul class="vlist">
+    <li><span class="chip w">Warto</span><div><b>Czajnik z regulacją temperatury</b> (150–350 zł) — <span class="why">zielona herbata w 75°C zamiast sparzonej goryczy w 100°C, woda 93°C pod przelew. Mała dopłata, codzienny efekt.</span></div></li>
+    <li><span class="chip w">Warto</span><div><b>Waga kuchenna + termometr szpilkowy</b> (60–150 zł łącznie) — <span class="why">dwa najtańsze przedmioty, które najbardziej poprawiają gotowanie: powtarzalność wypieków i koniec suchych piersi z kurczaka.</span></div></li>
+    <li><span class="chip w">Warto</span><div><b>Blender ręczny</b> (150–450 zł) — <span class="why">zupy krem prosto w garnku, majonez w słoiku, smoothie. Robi 90% roboty blenderowej, zajmuje szufladę, myje się w 10 sekund.</span></div></li>
+    <li><span class="chip w">Warto</span><div><b>Cyrkulator sous-vide</b> (300–600 zł) — <span class="why">restauracyjna precyzja za cenę patelni: stek medium-rare od ściany do ściany, pierś kurczaka, która nie jest watą. Najtańszy „poziom wyżej" w gotowaniu mięs.</span></div></li>
+    <li><span class="chip z">To zależy</span><div><b>Frytkownica beztłuszczowa (air fryer)</b> (300–1 200 zł) — <span class="why">to mały piekarnik konwekcyjny: mała komora = szybciej, chrupko i taniej energetycznie dla 1–2 porcji. Masz dobry piekarnik z termoobiegiem? Duplikat zabierający blat. Nie masz / gotujesz małe porcje? Świetny zakup. Rodzina → wersja dual-zone.</span></div></li>
+    <li><span class="chip z">To zależy</span><div><b>Termorobot</b> (Thermomix TM7 ~6 000 zł, Lidlomix ~2 000–2 500 zł, Bosch Cookit) — <span class="why">waży, sieka, gotuje i prowadzi za rękę — wybawienie przy braku czasu i gotowaniu z dziećmi. Nie zrobi: porządnego smażenia (Maillard wymaga patelni). Lidlomix daje ~85% Thermomixa za ~40% ceny; TM7 kupuj dla ekosystemu przepisów, nie dla „lepszego silnika".</span></div></li>
+    <li><span class="chip z">To zależy</span><div><b>Robot planetarny</b> (KitchenAid 1 800–3 500 zł, Kenwood, Bosch MUM od ~900 zł) — <span class="why">pieczesz chleb/ciasta co tydzień → bezcenny. KitchenAid to ikona designu (płacisz częściowo za wygląd), Kenwood daje więcej mocy i akcesoriów za te same pieniądze. Nie pieczesz → najdroższy wieszak na ściereczkę.</span></div></li>
+    <li><span class="chip z">To zależy</span><div><b>Wyciskarka wolnoobrotowa / sokowirówka</b> — <span class="why">kupuj wyłącznie, jeśli sok to istniejący RYTUAŁ, nie plan. Mycie sitek zniechęca skuteczniej niż cena; po trzecim tygodniu urządzenie idzie do szafki. Wolnoobrotowa: lepszy sok, ciszej, wolniej.</span></div></li>
+    <li><span class="chip b">Bajer</span><div><b>Blender wysokoobrotowy za 2–3 tys.</b> — <span class="why">(Vitamix i spółka) różnica względem dobrego kielichowego za 600–900 zł jest realna tylko przy codziennych smoothie z orzechów i mrożonek. Dla niedzielnego koktajlu — nadmiar mocy.</span></div></li>
+    <li><span class="chip b">Bajer</span><div><b>Ekspres wbudowany w zabudowę</b> (8–15 tys.) — <span class="why">ta sama kawa co z wolnostojącego automatu za 3 tys., ale serwis wymaga wypięcia z meblowej ściany. Architektoniczny szpan z najgorszym TCO w kuchni.</span></div></li>
+    <li><span class="chip b">Bajer</span><div><b>Urządzenia jednej potrawy</b> — <span class="why">wypiekacz do chleba, gofrownica, jajowar, maszynka do popcornu: kupuj tylko po 30 dniach świadomego „używałbym tego dziś?". Zwykle odpowiedź brzmi: piekarnik to zrobi.</span></div></li>
+  </ul>
+
+  <aside class="box pro"><b class="t">✅ Reguła 30 dni</b><p>Chcesz małe AGD? Zapisz datę i wróć za 30 dni. Jeśli przez miesiąc trzykrotnie złapiesz się na myśli „teraz by się przydało" — kupuj spokojnie, będzie używane. Jeśli nie — właśnie zaoszczędziłeś miejsce na blacie i kilkaset złotych.</p></aside>
+</section>
+
+<section class="sec" id="smart">
+  <header class="sec-head">
+    <span class="sec-no">09</span>
+    <div>
+      <p class="sec-kicker">Przekrojowo</p>
+      <h2>Smart AGD — co naprawdę działa</h2>
+      <p class="lead">Rok 2026 to szczyt mody na „AI w każdym sprzęcie". Prawda jest nudniejsza: inteligentne AGD ma dokładnie <mark>trzy zastosowania, które się bronią</mark> — i całą resztę, która istnieje po to, żeby uzasadnić wyższą cenę na półce.</p>
+    </div>
+  </header>
+
+  <h3>Trzy rzeczy, które się bronią</h3>
+  <ul class="vlist">
+    <li><span class="chip w">Warto</span><div><b>Start według taryfy i słońca</b> — <span class="why">zmywarka (i pralka) uruchamiana w taniej strefie G12 (~0,60 zł/kWh zamiast ~1,02) albo gdy fotowoltaika produkuje — jedyny smart, który płaci rachunki. Uwaga: zwykły przycisk „opóźnienie startu" robi to samo bez aplikacji.</span></div></li>
+    <li><span class="chip w">Warto</span><div><b>Powiadomienia, które zapobiegają stratom</b> — <span class="why">otwarte drzwi lodówki, koniec cyklu, brak soli w zmywarce, alarm wzrostu temperatury zamrażarki przy awarii — gdy jesteś na urlopie, ta ostatnia funkcja ratuje zamrażarkę pełną jedzenia.</span></div></li>
+    <li><span class="chip w">Warto</span><div><b>Zdalna diagnostyka serwisowa</b> — <span class="why">serwisant Miele/BSH odczytuje kod błędu przed wizytą i przyjeżdża z właściwą częścią. Mniej wizyt = niższy koszt naprawy.</span></div></li>
+  </ul>
+
+  <h3>Reszta — nazwijmy rzeczy po imieniu</h3>
+  <ul class="vlist">
+    <li><span class="chip b">Bajer</span><div><b>„AI" w nazwie funkcji</b> — <span class="why">w 2026 „AI Wash" to zwykle czujnik mętności znany od 20 lat plus dział marketingu. Pytaj, CO konkretnie funkcja mierzy i zmienia — jeśli odpowiedź brzmi „inteligentnie dostosowuje", to nie kupuj literek.</span></div></li>
+    <li><span class="chip b">Bajer</span><div><b>Ekrany dotykowe w drzwiach i frontach</b> — <span class="why">najszybciej starzejący się element sprzętu o najdłuższym cyklu życia. Telefon masz zawsze nowszy i zawsze przy sobie.</span></div></li>
+    <li><span class="chip b">Bajer</span><div><b>Przepisy w aplikacji producenta</b> — <span class="why">internet jest pełen lepszych przepisów, które nie wymagają konta i zgód marketingowych.</span></div></li>
+    <li><span class="chip z">To zależy</span><div><b>Matter i integracja z domem</b> — <span class="why">standard Matter powoli wchodzi do AGD (deklaracje Samsung, LG, Haier, BSH), a Home Assistant integruje coraz więcej lokalnie, bez chmury. Kierunek słuszny — ale dziś kupowanie sprzętu „dla Matter" to przedpłata na obietnicę.</span></div></li>
+  </ul>
+
+  <aside class="box trap"><b class="t">🪤 Pułapka: funkcje na łasce chmury</b><p>Każda funkcja działająca przez serwer producenta zniknie razem z tym serwerem — historia smart home zna dziesiątki wyłączonych usług, po których zostały „głupie" urządzenia. Zasada bezpieczeństwa: <strong>sprzęt musi być w pełni używalny bez aplikacji</strong>. Jeśli konfiguracja, programy albo podstawowe funkcje wymagają konta i chmury — to nie jest Twój sprzęt, tylko abonament z klauzulą wypowiedzenia po stronie producenta.</p></aside>
+
+  <div class="pull">
+    <p>Smart ma być przyprawą do dobrej mechaniki. Jeśli jest daniem głównym — ktoś oszczędził na silniku.</p>
+    <cite>zasada nr 5 w praktyce</cite>
+  </div>
+</section>
+
+<section class="sec" id="energia">
+  <header class="sec-head">
+    <span class="sec-no">10</span>
+    <div>
+      <p class="sec-kicker">Przekrojowo</p>
+      <h2>Energia i pieniądze</h2>
+      <p class="lead">Po zakończeniu mrożenia cen (31.12.2025) prąd w taryfie G11 kosztuje realnie ok. <strong>1,02 zł/kWh</strong> brutto z dystrybucją; tania strefa G12 to ok. <strong>0,60 zł/kWh</strong>. Przy takich stawkach klasa energetyczna bywa ważniejsza niż rabat — ale tylko tam, gdzie sprzęt naprawdę pracuje. Policzmy.</p>
+    </div>
+  </header>
+
+  <h3>Dwie skale etykiet — nie daj się zmylić</h3>
+  <p>Od 2021 lodówki, zmywarki i pralki mają <strong>nową skalę A–G</strong> (bez plusów; dawne A+++ to dziś zwykle C–D — celowo, żeby zostawić miejsce na postęp). Piekarniki i okapy wciąż czekają na rewizję przepisów UE i noszą <strong>starą skalę z plusami</strong>, a płyty grzewcze nie mają etykiet wcale. Skutek: „klasa A" na zmywarce to rynkowa czołówka, „klasa A" na okapie — przeciętność. Porównuj klasę tylko w obrębie tej samej kategorii i skali; QR na etykiecie prowadzi do unijnej bazy EPREL z pełną kartą produktu.</p>
+
+  <div class="elabel">
+    <div class="card">
+      <h4>Nowa skala (2021) — lodówki, zmywarki, pralki</h4>
+      <div class="ebar"><i style="width:22%;background:#009640">A</i><small>rynkowa czołówka, droga</small></div>
+      <div class="ebar"><i style="width:30%;background:#52AE32">B</i></div>
+      <div class="ebar"><i style="width:38%;background:#A8C813">C</i><small>≈ dawne A+++</small></div>
+      <div class="ebar"><i style="width:46%;background:#FBBA00">D</i><small>sweet spot ceny</small></div>
+      <div class="ebar"><i style="width:54%;background:#F18101">E</i></div>
+      <div class="ebar"><i style="width:62%;background:#E94E1B">F</i></div>
+      <div class="ebar"><i style="width:70%;background:#E2001A">G</i></div>
+    </div>
+    <div class="card">
+      <h4>Stara skala — piekarniki i okapy (rewizja UE w toku)</h4>
+      <div class="ebar"><i style="width:22%;background:#009640">A+++</i></div>
+      <div class="ebar"><i style="width:30%;background:#52AE32">A++</i></div>
+      <div class="ebar"><i style="width:38%;background:#A8C813">A+</i><small>typowy dobry piekarnik</small></div>
+      <div class="ebar"><i style="width:46%;background:#FBBA00">A</i><small>brzmi świetnie, znaczy „przeciętnie"</small></div>
+      <div class="ebar"><i style="width:54%;background:#F18101">B</i></div>
+      <div class="ebar"><i style="width:62%;background:#E94E1B">C</i></div>
+      <div class="ebar"><i style="width:70%;background:#E2001A">D</i></div>
+    </div>
+  </div>
+
+  <div class="calc">
+    <h3>Kalkulator: ile sprzęt kosztuje po zakupie</h3>
+    <p style="font-size:.92rem;color:var(--ink-soft)">Przesuń suwak na swoją stawkę za prąd — tabela przeliczy roczne i dziesięcioletnie koszty typowych scenariuszy użycia.</p>
+    <div class="ctl">
+      <label for="kwhprice">Cena prądu</label>
+      <input type="range" id="kwhprice" min="0.40" max="1.60" step="0.01" value="1.02">
+      <output id="kwhout">1,02 zł/kWh</output>
+      <span class="presets">
+        <button type="button" data-v="1.02">G11 ~1,02</button>
+        <button type="button" data-v="0.60">G12 noc ~0,60</button>
+        <button type="button" data-v="1.30">drogi prąd 1,30</button>
+      </span>
+    </div>
+    <div class="tablewrap" style="border:none;box-shadow:none;margin:0"><table class="costs">
+      <thead><tr><th>Sprzęt i scenariusz</th><th>kWh/rok</th><th>zł/rok</th><th>zł/10 lat</th></tr></thead>
+      <tbody>
+        <tr data-kwh="110"><td>Lodówka, klasa A<small>kombi ~300 l, praca 24/7</small></td><td>~110</td><td class="yr"></td><td class="dec"></td></tr>
+        <tr data-kwh="270" class="hl"><td>Lodówka, klasa E<small>ta sama pojemność — różnica to czysta klasa</small></td><td>~270</td><td class="yr"></td><td class="dec"></td></tr>
+        <tr data-kwh="220"><td>Zmywarka, program ECO<small>5 cykli/tydz. × ~0,85 kWh</small></td><td>~220</td><td class="yr"></td><td class="dec"></td></tr>
+        <tr data-kwh="390" class="hl"><td>Zmywarka, program szybki 60′<small>te same naczynia, 2× więcej prądu</small></td><td>~390</td><td class="yr"></td><td class="dec"></td></tr>
+        <tr data-kwh="400"><td>Płyta indukcyjna<small>codzienne gotowanie rodziny</small></td><td>~400</td><td class="yr"></td><td class="dec"></td></tr>
+        <tr data-kwh="140"><td>Piekarnik<small>3 pieczenia/tydz. × ~0,9 kWh</small></td><td>~140</td><td class="yr"></td><td class="dec"></td></tr>
+        <tr data-kwh="45"><td>Pyroliza<small>1 cykl/mies. × ~3,5 kWh</small></td><td>~45</td><td class="yr"></td><td class="dec"></td></tr>
+        <tr data-kwh="150"><td>Ekspres automatyczny<small>2–3 kawy dziennie + utrzymanie ciepła</small></td><td>~150</td><td class="yr"></td><td class="dec"></td></tr>
+        <tr data-kwh="150"><td>Czajnik elektryczny<small>2–3 gotowania dziennie</small></td><td>~150</td><td class="yr"></td><td class="dec"></td></tr>
+        <tr data-kwh="60"><td>Mikrofalówka + okap razem<small>typowe użycie domowe</small></td><td>~60</td><td class="yr"></td><td class="dec"></td></tr>
+      </tbody>
+    </table></div>
+    <p style="font-size:.85rem;color:var(--ink-faint);margin-top:.8rem">Wartości kWh to realistyczne szacunki dla typowego gospodarstwa — Twoje zużycie zależy od nawyków. Sens ćwiczenia: porównanie rzędów wielkości między wierszami.</p>
+  </div>
+
+  <h3>Trzy wnioski z tabeli</h3>
+  <ul>
+    <li><strong>Lodówka to jedyny sprzęt, gdzie klasa energetyczna realnie zarabia:</strong> różnica A vs E to ~160 zł rocznie i ~1 600 zł w dekadę. Jeśli dopłata do lepszej klasy jest niższa — bierz. Jeśli wyższa — sweet spot to C/D.</li>
+    <li><strong>Nawyk bije klasę:</strong> zmywarka klasy A włączana na programie „szybkim 60 minut" kosztuje więcej niż klasa D na ECO. Najtańszy kWh to ten przesunięty na program ECO i tanią strefę.</li>
+    <li><strong>Piekarnik i okap można kupić „energetycznie byle jakie"</strong> — przy ich czasie pracy różnice klas to kilkadziesiąt złotych rocznie. Te pieniądze przenieś na pyrolizę albo ciszę okapu.</li>
+  </ul>
+
+  <aside class="box pro"><b class="t">✅ Taryfa G12 — darmowe pieniądze dla cierpliwych</b><p>Jeśli możesz przesunąć zmywarkę, pranie i ładowanie auta na noc (22/23–6/7) i weekendy, zmiana taryfy z G11 na G12/G12w potrafi ściąć rachunek o 20–30% bez żadnej zmiany sprzętu. Wniosek składa się u dystrybutora, zwykle online. To najlepiej oprocentowana inwestycja w tym przewodniku: 0 zł nakładu.</p></aside>
+</section>
+
+<section class="sec" id="marki">
+  <header class="sec-head">
+    <span class="sec-no">11</span>
+    <div>
+      <p class="sec-kicker">Przekrojowo</p>
+      <h2>Marki bez ściemy</h2>
+      <p class="lead">Na półce widzisz dwadzieścia logotypów. W rzeczywistości kupujesz od kilku koncernów — a w obrębie jednej marki różnica między serią budżetową a premium bywa większa niż między markami. Oto mapa, której sklepy nie wieszają przy kasie.</p>
+    </div>
+  </header>
+
+  <h3>Kto naprawdę produkuje</h3>
+  <div class="brands">
+    <div class="brand"><b>BSH</b><div class="who">Bosch · Siemens · Neff · Gaggenau</div><p>Bosch i Siemens to te same fabryki i podzespoły w innym wzornictwie. Neff = piekarniki dla pasjonatów (drzwi Slide&amp;Hide), Gaggenau = liga kosmiczna. Patrz na serię: Bosch Serie 2 i Serie 8 dzieli przepaść.</p></div>
+    <div class="brand"><b>Electrolux Group</b><div class="who">Electrolux · AEG · Zanussi</div><p>AEG to marka premium grupy, Zanussi — budżetowa. Mocni w piekarnikach z parą (SteamBake/SteamPro) i zmywarkach z AirDry.</p></div>
+    <div class="brand"><b>Beko Europe / Arçelik</b><div class="who">Beko · Grundig · Whirlpool EMEA · Indesit · Hotpoint</div><p>Turecki gigant, który w 2024 przejął europejski biznes AGD Whirlpoola. Beko = król stosunku ceny do możliwości w budżecie. Marki „amerykańskie" w Europie to dziś ten sam koncern.</p></div>
+    <div class="brand"><b>Haier Group</b><div class="who">Haier · Candy · Hoover · GE Appliances</div><p>Największy producent AGD świata. Haier celuje wyżej (dobre lodówki), Candy/Hoover to półka budżetowa z dużą ilością „smart" w taniej elektronice.</p></div>
+    <div class="brand"><b>Samsung · LG</b><div class="who">elektronika, która robi AGD</div><p>Świetne kompresory inwerterowe (10 lat gwarancji), mocne lodówki i pralki, dużo ekranów i AI. Sprawdź przed zakupem sieć serwisu AGD w Twojej okolicy — bywa rzadsza niż u europejskich graczy.</p></div>
+    <div class="brand"><b>Miele</b><div class="who">niezależna firma rodzinna</div><p>Deklarowane testy na 20 lat użytkowania i serwis, który przyjeżdża po dekadach. Najdroższa — i jedyna, przy której „kupuję raz na zawsze" to strategia, nie slogan.</p></div>
+    <div class="brand"><b>Liebherr</b><div class="who">tylko chłodnictwo</div><p>Robi wyłącznie lodówki i zamrażarki — i robi je najlepiej (BioFresh). Punkt odniesienia kategorii.</p></div>
+    <div class="brand"><b>Amica</b><div class="who">polski producent (Wronki)</div><p>Płyty i piekarniki produkuje sama — uczciwa jakość za rozsądne pieniądze i łatwy serwis. Lodówki czy pralki pod tą marką bywają OEM z Azji — oceniaj model, nie logo.</p></div>
+    <div class="brand"><b>Smeg i spółka designerska</b><div class="who">styl jako produkt</div><p>Kupujesz wzornictwo retro do pięknej kuchni — technika w środku jest poprawna, nie wybitna. Świadomy wybór estetyczny, nie techniczny.</p></div>
+  </div>
+
+  <h3>Trwałość i prawo do naprawy</h3>
+  <ul>
+    <li><strong>Części zamienne:</strong> unijne przepisy ecodesign zobowiązują producentów do dostępności części do zmywarek, pralek i lodówek przez <strong>7–10 lat</strong> od końca produkcji (zależnie od kategorii i części) oraz do udostępniania dokumentacji serwisom. Kierunek: indeks naprawialności na etykietach (Francja już go ma).</li>
+    <li><strong>Gwarancje „10 lat na silnik/kompresor":</strong> czytaj gwiazdkę — zwykle obejmują samą część, bez robocizny i dojazdu, i wymagają rejestracji produktu w 30–90 dni od zakupu. Zarejestruj od razu przy rozpakowaniu.</li>
+    <li><strong>Przed zakupem sprawdź serwis, nie tylko sprzęt:</strong> wpisz „[marka] serwis [twoje miasto]" i poczytaj opinie. Najlepsza zmywarka z serwisem oddalonym o 200 km to zła zmywarka.</li>
+    <li><strong>Ubezpieczenia sklepowe („przedłużona gwarancja"):</strong> wysokomarżowy produkt finansowy. Zwykle nie warto — wyjątkiem bywa sprzęt z ekranami i elektroniką premium, gdzie pojedyncza naprawa kosztuje 1/3 ceny sprzętu.</li>
+  </ul>
+
+  <div class="pull">
+    <p>Logo na froncie mówi, kto sprzedał. Seria i fabryka mówią, co kupiłeś. Serwis mówi, jak długo się będziesz cieszyć.</p>
+    <cite>zasada nr 6 w praktyce</cite>
+  </div>
+</section>
+
+<section class="sec" id="budzet">
+  <header class="sec-head">
+    <span class="sec-no">12</span>
+    <div>
+      <p class="sec-kicker">Strategia</p>
+      <h2>Strategie budżetowe</h2>
+      <p class="lead">Ten sam budżet można wydać mądrze i głupio. Głupio: wszystko z jednej „ładnej" linii premium. Mądrze: <mark>pieniądze tam, gdzie codzienny kontakt i mechanika, oszczędności tam, gdzie sprzęt po prostu grzeje</mark>. Trzy gotowe rozkłady na zabudowę (płyta, piekarnik, lodówka, zmywarka, okap, mikrofala):</p>
+    </div>
+  </header>
+
+  <h3>Trzy playbooki</h3>
+  <div class="tiers">
+    <div class="tier"><i>Rozsądne minimum</i><b>~10–13 tys. zł</b><p>Indukcja podstawowa dobrej marki (1,8 tys.) · piekarnik z pierścieniem, bez pyrolizy (2 tys.) · lodówka inwerter + No Frost (2,5 tys.) · zmywarka z auto-open (2,2 tys.) · okap przyzwoity (1 tys.) · mikrofala (0,5 tys.). Kompletna, bezawaryjna kuchnia bez kompromisów w gotowaniu.</p></div>
+    <div class="tier hot"><i>Komfort na lata</i><b>~18–25 tys. zł</b><p>Indukcja z flex i czujnikiem smażenia (3,5 tys.) · piekarnik pyroliza + sonda + para (4 tys.) · lodówka ze strefą 0°C, ≤38 dB (4,5 tys.) · zmywarka zeolit/3. szuflada ≤42 dB (3,5 tys.) · okap BLDC cichy (2,5 tys.) · mikrofala inwerter (0,8 tys.). Każda złotówka pracuje codziennie.</p></div>
+    <div class="tier"><i>Premium z sensem</i><b>~35–60 tys. zł</b><p>Selektywnie tam, gdzie premium ma przewagę: Liebherr BioFresh · Miele zmywarka · combi-steam (AEG/Miele) · Bora/downdraft na wyspie. Reszta z półki „komfort" — nikt nie zauważy, a Ty zaoszczędzisz kilkanaście tysięcy.</p></div>
+  </div>
+
+  <h3>Gdzie nie wolno oszczędzać</h3>
+  <ul>
+    <li><strong>Instalacja:</strong> elektryk pod 400 V dla płyty, kanał 150 mm dla okapu, porządne przyłącze wody z Aquastopem. Błędy tu degradują każdy sprzęt postawiony wyżej.</li>
+    <li><strong>Montaż zabudowy:</strong> lodówka bez wentylacji niszy i piekarnik krzywo wpasowany skracają życie sprzętu o lata.</li>
+    <li><strong>Cisza tam, gdzie mieszkasz:</strong> w aneksie kuchennym dopłata do dB w zmywarce, lodówce i okapie to dopłata do zdrowia psychicznego.</li>
+  </ul>
+
+  <h3>Jak kupować taniej — legalne kody do gry</h3>
+  <ul class="vlist">
+    <li><span class="chip w">Warto</span><div><b>Zeszłoroczne modele</b> — <span class="why">AGD zmienia się kosmetycznie: następca dostaje nowy panel i +15% ceny. Model „2024/2025" z magazynu to ten sam sprzęt o 20–35% taniej. Porównaj karty produktów w EPREL — zwykle różni je nazwa.</span></div></li>
+    <li><span class="chip w">Warto</span><div><b>Ekspozycje i outlety</b> — <span class="why">rysa na boku, którego nigdy nie zobaczysz w zabudowie: −20–40%. Sprawdź kompletność akcesoriów i pełną gwarancję (przy ekspozycjach bywa zachowana).</span></div></li>
+    <li><span class="chip w">Warto</span><div><b>Pakiet przy kuchni na wymiar</b> — <span class="why">studia meblowe mają umowy dystrybucyjne: zestaw AGD często schodzi 10–15% poniżej cen sklepowych. Negocjuj zestawem, nie sztuką.</span></div></li>
+    <li><span class="chip z">To zależy</span><div><b>Black Friday i festiwale promocji</b> — <span class="why">realne okazje istnieją, ale obok cen „obniżonych" z podniesionej bazy. Śledź cenę konkretnego modelu w porównywarce 2–3 miesiące wcześniej — kupuj wykres, nie plakat.</span></div></li>
+    <li><span class="chip w">Warto</span><div><b>Cashbacki producentów</b> — <span class="why">BSH, Electrolux i inni cyklicznie zwracają 200–1000 zł za rejestrację zakupu. Sprawdź strony producentów przed zakupem — to pieniądze za wypełnienie formularza.</span></div></li>
+  </ul>
+
+  <aside class="box pro"><b class="t">✅ Kolejność decyzji przy projektowaniu kuchni</b><p>Najpierw wymiary i instalacje (nisze, przyłącza, kanał) → potem sprzęty, których dotykasz codziennie (płyta, zmywarka, lodówka) → na końcu piekarnik, okap i mikrofala. Odwrotna kolejność — „zakochałem się w piekarniku, dobiorę resztę" — kończy się kompromisami wszędzie indziej.</p></aside>
+</section>
+
+<section class="sec" id="flagi">
+  <header class="sec-head">
+    <span class="sec-no">13</span>
+    <div>
+      <p class="sec-kicker">Samoobrona konsumencka</p>
+      <h2>Słownik marketingowej ściemy</h2>
+      <p class="lead">Krótki kurs czytania ulotek. Gdy widzisz te hasła, ręka powinna instynktownie wracać do kieszeni.</p>
+    </div>
+  </header>
+
+  <ul class="vlist">
+    <li><span class="chip b">Bajer</span><div><b>„Jonizacja", „nano-srebro", „aktywny tlen"</b> — <span class="why">pseudonaukowa posypka bez mierzalnego efektu w warunkach domowych. Higienę w lodówce robi temperatura, w zmywarce — 60°C i detergent.</span></div></li>
+    <li><span class="chip b">Bajer</span><div><b>„AI" przed nazwą każdej funkcji</b> — <span class="why">pytanie kontrolne: co mierzy i co zmienia? Brak konkretnej odpowiedzi = czujnik z 2005 roku w nowym sweterku.</span></div></li>
+    <li><span class="chip b">Bajer</span><div><b>„20 programów / 15 funkcji"</b> — <span class="why">używać będziesz trzech. Liczba programów to koszt menu, nie wartość sprzętu. Szukaj AUTO z czujnikiem zamiast długiej listy.</span></div></li>
+    <li><span class="chip b">Bajer</span><div><b>„Klasa A+++" jako argument w 2026</b> — <span class="why">jeśli kategoria ma nową skalę (lodówki, zmywarki, pralki), to oznaczenie z plusami opisuje sprzęt sprzed rescalingu — czyli zalegający magazyn. Sprawdź w EPREL, czym jest naprawdę.</span></div></li>
+    <li><span class="chip b">Bajer</span><div><b>Wydajność/moc maksymalna jako główna liczba</b> — <span class="why">okap „aż 750 m³/h" (przy 72 dB), blender „2200 W" (przez 20 sekund), odkurzacz... wszędzie ta sama sztuczka: parametr szczytowy zamiast roboczego. Pytaj o wartości przy normalnym używaniu.</span></div></li>
+    <li><span class="chip b">Bajer</span><div><b>„10 lat gwarancji*"</b> — <span class="why">gwiazdka robi całą robotę: sama część (inwerter/kompresor), bez robocizny, po rejestracji, nieraz tylko u wskazanego serwisu. Realna wartość: umiarkowana. Przeczytaj warunki przed zakupem, nie po awarii.</span></div></li>
+    <li><span class="chip b">Bajer</span><div><b>„Niemiecka/japońska jakość"</b> — <span class="why">kraj brandu ≠ kraj fabryki ≠ jakość serii. Bosch Serie 2 i Gaggenau to ten sam koncern. Oceniaj konkretny model: testy, opinie serwisantów, karta EPREL.</span></div></li>
+    <li><span class="chip b">Bajer</span><div><b>Pojemność brutto, „miejsc na 14 kompletów", „XXL"</b> — <span class="why">liczby z laboratorium marketingu. Liczy się pojemność netto (lodówka) i realny załadunek Twoich garnków (zmywarka — zabierz do sklepu największy i przymierz, serio).</span></div></li>
+    <li><span class="chip b">Bajer</span><div><b>„Cichy — tylko 39 dB"</b> — <span class="why">zmierzony w trybie nocnym/eco przy minimalnych obrotach. Porównuj dB dla tego samego programu między modelami i pamiętaj: skala jest logarytmiczna, 3 dB różnicy to dwa razy więcej energii akustycznej.</span></div></li>
+  </ul>
+
+  <h3>Pięć pytań, które zadajesz sprzedawcy</h3>
+  <ol style="max-width:46rem;padding-left:1.3rem">
+    <li><strong>Ile dB ma ten sprzęt na programie/biegu, którego będę używać codziennie?</strong> (nie w trybie nocnym)</li>
+    <li><strong>Co dokładnie obejmuje przedłużona gwarancja na silnik/kompresor</strong> — część, robocizna, dojazd?</li>
+    <li><strong>Gdzie jest najbliższy autoryzowany serwis i jaki ma czas reakcji?</strong></li>
+    <li><strong>Czy cena zawiera dostawę, wniesienie, podłączenie i utylizację starego sprzętu?</strong> (każde „nie" to 100–300 zł)</li>
+    <li><strong>Który zeszłoroczny model ma tę samą specyfikację?</strong> (najlepsze pytanie tej listy — sprzedawca wie)</li>
+  </ol>
+</section>
+
+<section class="sec" id="sciaga">
+  <header class="sec-head">
+    <span class="sec-no">14</span>
+    <div>
+      <p class="sec-kicker">Do wydruku · Ctrl/Cmd+P</p>
+      <h2>Ściąga do sklepu</h2>
+      <p class="lead">Esencja przewodnika w punktach kontrolnych. Zaznaczaj przy porównywaniu modeli.</p>
+    </div>
+  </header>
+
+  <div class="checks">
+    <div class="check"><h4>🔥 Płyta indukcyjna</h4><ul>
+      <li>Grzanie ciągłe na niskich mocach (test masła)</li>
+      <li>Sterowanie suwakiem lub pokrętłem</li>
+      <li>Funkcja limitu mocy (jeśli 1 faza / blok)</li>
+      <li>Booster + timer z wyłączeniem na każde pole</li>
+      <li>Strefa flex — jeśli używasz brytfann</li>
+      <li>Czujnik smażenia w średniej półce</li>
+    </ul></div>
+    <div class="check"><h4>♨️ Piekarnik</h4><ul>
+      <li>Pyroliza (prawdziwa, nie „aqua")</li>
+      <li>Termoobieg z grzałką pierścieniową</li>
+      <li>Sonda temperatury w zestawie</li>
+      <li>Dodatek pary do pieczywa</li>
+      <li>Prowadnice teleskopowe (pyro-proof?)</li>
+      <li>3–4 szyby w drzwiach, demontowalne</li>
+    </ul></div>
+    <div class="check"><h4>❄️ Lodówka</h4><ul>
+      <li>Kompresor inwerterowy (gwarancja 10 lat)</li>
+      <li>≤38 dB(A) przy aneksie kuchennym</li>
+      <li>Total No Frost</li>
+      <li>Strefa świeżości ~0°C z regulacją wilgotności</li>
+      <li>Klasa C/D (nowa skala) — licz dopłatę do A</li>
+      <li>Pojemność NETTO + zmierzona nisza i zawiasy</li>
+    </ul></div>
+    <div class="check"><h4>💧 Zmywarka</h4><ul>
+      <li>60 cm (45 tylko z braku miejsca)</li>
+      <li>Zeolit albo auto-otwieranie drzwi</li>
+      <li>≤42 dB przy aneksie / ≤44 za drzwiami</li>
+      <li>Program AUTO z czujnikiem mętności</li>
+      <li>Pełny Aquastop na wężu</li>
+      <li>Kosze: regulacja, składane kolce — przymierz garnek</li>
+    </ul></div>
+    <div class="check"><h4>🌀 Okap</h4><ul>
+      <li>Wydajność = kubatura × 10–12 na biegu 2–3</li>
+      <li>≤55 dB na biegu roboczym</li>
+      <li>Silnik bezszczotkowy (BLDC)</li>
+      <li>Kanał 150 mm bez redukcji, gładka rura</li>
+      <li>Szerokość ≥ płyty (wyspa: szerzej)</li>
+      <li>Filtry: alu do zmywarki, węgiel long-life</li>
+    </ul></div>
+    <div class="check"><h4>📐 Instalacja przed zakupem</h4><ul>
+      <li>400 V (2–3 fazy) do płyty — albo plan na limit mocy</li>
+      <li>Kanał wentylacyjny / strategia recyrkulacji</li>
+      <li>Przyłącze i odpływ wody dla zmywarki (+ kostkarki?)</li>
+      <li>Wentylacja niszy lodówki w zabudowie</li>
+      <li>Wymiary nisz spisane z miarki, nie z pamięci</li>
+      <li>Rekuperacja? → okap tylko recyrkulacyjny / projekt</li>
+    </ul></div>
+    <div class="check"><h4>💸 Przy kasie</h4><ul>
+      <li>Cena z dostawą, podłączeniem i utylizacją</li>
+      <li>Zeszłoroczny model o tej samej specyfikacji?</li>
+      <li>Cashback producenta do odebrania?</li>
+      <li>Historia ceny w porównywarce (nie „promocja")</li>
+      <li>Rejestracja przedłużonej gwarancji w terminie</li>
+      <li>Serwis marki w Twojej okolicy sprawdzony</li>
+    </ul></div>
+    <div class="check"><h4>🧠 Zasady nadrzędne</h4><ul>
+      <li>Płacę za codzienny kontakt, nie za święta</li>
+      <li>Mechanika przed elektroniką</li>
+      <li>Klasa energetyczna × godziny pracy</li>
+      <li>Decybele czytam jak drugą cenę</li>
+      <li>Smart ma działać też bez chmury</li>
+      <li>Kupuję serię i serwis, nie logo</li>
+    </ul></div>
+  </div>
+</section>
+
+<footer class="foot">
+  <p class="sig">Dobra kuchnia to ta, w której sprzęt robi swoje i nie woła o uwagę.</p>
+  <p style="margin-top:.8rem">Wszystkie ceny w przewodniku są <strong>orientacyjne</strong> (rynek polski, połowa 2026) i służą do porównań rzędów wielkości, nie jako cennik. Stawki energii: taryfa G11 ≈ 1,02 zł/kWh brutto z dystrybucją, G12 strefa nocna ≈ 0,60 zł/kWh (po zakończeniu mrożenia cen 31.12.2025).</p>
+  <ul>
+    <li>Źródła energetyczne: <a href="https://energy-efficient-products.ec.europa.eu/product-list/domestic-ovens_en">Komisja Europejska — etykiety piekarników</a> · <a href="https://single-market-economy.ec.europa.eu/single-market/european-standards/harmonised-standards/ecodesign-and-energy-labelling-domestic-ovens-hobs-and-range-hoods_en">rewizja ecodesign dla sprzętu kuchennego</a> · <a href="https://wysokienapiecie.pl/115767-ceny-pradu-na-2026-ile-lacznie-zaplacimy-kto-odczuje-obnizke/">WysokieNapiecie.pl — ceny prądu 2026</a> · <a href="http://cena-pradu.pl/taryfy.html">cena-pradu.pl — taryfy G11/G12</a></li>
+    <li>Trendy rynkowe: <a href="https://www.t3.com/home-living/kitchen/im-an-appliance-expert-here-are-7-kitchen-trends-i-hope-to-see-in-2026">T3 — kitchen trends 2026</a> · <a href="https://derkern.miele.co.uk/2025/11/20/kitchen-appliance-trends-2026/">Miele — appliance trends 2026</a> · <a href="https://www.ajmadison.com/learn/cooking/trends/cooking-appliance-trends-2026/">AJ Madison — cooking trends 2026</a></li>
+  </ul>
+  <p style="margin-top:1rem;font-family:var(--mono);font-size:.7rem;color:var(--ink-faint)">Przewodnik wygenerowany z Claude Code · czerwiec 2026</p>
+</footer>
+</main>
+</div>
+
+<script>
+// ----- progress bar -----
+const pbar=document.getElementById('pbar');
+let ticking=false;
+function onScroll(){
+  if(ticking)return;ticking=true;
+  requestAnimationFrame(()=>{
+    const h=document.documentElement;
+    const max=h.scrollHeight-h.clientHeight;
+    pbar.style.width=(max>0?(h.scrollTop/max)*100:0)+'%';
+    ticking=false;
+  });
+}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+// ----- TOC: open on desktop, scrollspy -----
+const tocbox=document.getElementById('tocbox');
+const mq=matchMedia('(min-width:1080px)');
+function syncToc(){tocbox.open=mq.matches}
+mq.addEventListener?.('change',syncToc);syncToc();
+
+const links=[...document.querySelectorAll('.toc a')];
+const byId=Object.fromEntries(links.map(a=>[a.getAttribute('href').slice(1),a]));
+const spy=new IntersectionObserver(es=>{
+  es.forEach(e=>{
+    if(e.isIntersecting){
+      links.forEach(a=>a.classList.remove('on'));
+      byId[e.target.id]?.classList.add('on');
+    }
+  });
+},{rootMargin:'-12% 0px -78% 0px'});
+
+// ----- section reveal -----
+const reveal=new IntersectionObserver(es=>{
+  es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');reveal.unobserve(e.target)}});
+},{rootMargin:'0px 0px -8% 0px'});
+
+document.querySelectorAll('section.sec[id]').forEach(s=>{spy.observe(s);reveal.observe(s)});
+
+// ----- energy calculator -----
+const priceInput=document.getElementById('kwhprice');
+const priceOut=document.getElementById('kwhout');
+const fmt=n=>n.toLocaleString('pl-PL',{maximumFractionDigits:0});
+function recalc(){
+  if(!priceInput)return;
+  const p=parseFloat(priceInput.value);
+  priceOut.textContent=p.toFixed(2).replace('.',',')+' zł/kWh';
+  document.querySelectorAll('[data-kwh]').forEach(row=>{
+    const kwh=parseFloat(row.dataset.kwh);
+    const yr=row.querySelector('.yr'),dec=row.querySelector('.dec');
+    if(yr)yr.textContent=fmt(kwh*p)+' zł';
+    if(dec)dec.textContent=fmt(kwh*p*10)+' zł';
+  });
+}
+priceInput?.addEventListener('input',recalc);
+document.querySelectorAll('.presets button').forEach(b=>{
+  b.addEventListener('click',()=>{priceInput.value=b.dataset.v;recalc()});
+});
+recalc();
+</script>
+</body>
+</html>
