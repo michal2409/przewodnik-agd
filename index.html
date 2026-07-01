@@ -200,6 +200,17 @@ details.deep .body strong{color:var(--ink)}
 .tier b{display:block;font-family:var(--serif);font-size:1.45rem;font-weight:620;margin:.3rem 0 .45rem;letter-spacing:-.01em}
 .tier p{font-size:.88rem;color:var(--ink-soft)}
 
+/* ============ MODEL PICKS ============ */
+.picks{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1rem;margin:1.4rem 0}
+.pick{border:1px solid var(--line);border-radius:16px;padding:1.15rem 1.2rem;background:var(--paper-2);box-shadow:var(--shadow);position:relative}
+.pick.hot{border:1.5px solid var(--terra);background:linear-gradient(180deg,var(--terra-wash),var(--paper-2) 55%)}
+.pick.hot::after{content:"sweet spot";position:absolute;top:-.7rem;right:.9rem;font-family:var(--mono);font-size:.58rem;letter-spacing:.12em;text-transform:uppercase;background:var(--terra);color:#fff;padding:.25em .7em;border-radius:999px}
+.pick i{font-style:normal;font-family:var(--mono);font-size:.64rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-faint)}
+.pick b{display:block;font-family:var(--mono);font-size:.92rem;font-weight:700;margin:.35rem 0 .2rem;color:var(--ink);letter-spacing:-.01em}
+.pick .why{font-size:.88rem;color:var(--ink-soft);margin:.45rem 0}
+.pick .price{font-family:var(--mono);font-size:.72rem;color:var(--terra-deep);letter-spacing:.04em}
+.pick-note{font-size:.88rem;color:var(--ink-soft);max-width:46rem;margin:-.4rem 0 1.2rem}
+
 /* ============ PULL QUOTE ============ */
 .pull{border-left:4px solid var(--terra);padding:.4rem 0 .4rem 1.4rem;margin:2rem 0;max-width:44rem}
 .pull p{font-family:var(--serif);font-style:italic;font-weight:480;font-size:clamp(1.25rem,2.2vw,1.6rem);line-height:1.35;color:var(--ink)}
@@ -406,6 +417,14 @@ table.costs tr.hl td{background:color-mix(in srgb,var(--amber-wash) 55%,transpar
     <div class="tier hot"><i>Komfort</i><b>3 000–5 000 zł</b><p>Suwak na każde pole, strefa flex, czujnik smażenia, lepsze falowniki (mniej kompromisów mocy), cichsza praca. Tu mieszka najlepszy stosunek ceny do codziennej radości.</p></div>
     <div class="tier"><i>Premium z sensem</i><b>6 000–20 000+ zł</b><p>Płyta z okapem (Bora, Elica) dla wyspy, pełna powierzchnia (Gaggenau) dla entuzjastów. Płacisz za architekturę kuchni, nie tylko za gotowanie.</p></div>
   </div>
+
+  <h3>Konkretne modele <span class="tag">czerwiec 2026 · PL</span></h3>
+  <p class="pick-note">Numery katalogowe do wpisania w porównywarce. Ceny orientacyjne (brutto, wolnostojące/zabudowa) — sprawdź EPREL i aktualną cenę przed zakupem. Modele się wycofują: jeśli brak na magazynie, szukaj następcy z tą samą specyfikacją w karcie produktu.</p>
+  <div class="picks">
+    <div class="pick"><i>Solidna baza</i><b>Bosch PUE611BB5E</b><p class="why">Serie 4, 60 cm, 4 pola, PowerBoost, PowerManagement (230 V w bloku), TouchSelect. Bez flexa i PerfectFry — ale gotuje porządnie za rozsądne pieniądze.</p><p class="price">~1 000–1 500 zł</p></div>
+    <div class="pick hot"><i>Komfort</i><b>Bosch PVS651FC5E</b><p class="why">Serie 6, PerfectFry (czujnik temperatury patelni), Combi Zone (bridge), 17 poziomów mocy, PowerManagement. Najlepszy stosunek w 60 cm.</p><p class="price">~3 200–4 200 zł</p></div>
+    <div class="pick"><i>Premium</i><b>Bosch PXY875DC1E</b><p class="why">Serie 8, 80 cm, PerfectFry Plus, 2× FlexInduction Plus, suwak DirectSelect Premium. Albo <strong>Bora Professional 3.0</strong> (downdraft nad wyspą) — inna liga, ten sam sens: architektura kuchni.</p><p class="price">~5 500–8 000 zł · Bora od ~12 000 zł</p></div>
+  </div>
 </section>
 
 <section class="sec" id="piekarnik">
@@ -472,6 +491,13 @@ table.costs tr.hl td{background:color-mix(in srgb,var(--amber-wash) 55%,transpar
     <div class="tier hot"><i>Komfort</i><b>3 000–5 000 zł</b><p>Pyroliza + sonda + dodatek pary + teleskopy. Ten zestaw zamyka temat piekarnika na 15 lat. Bosch Serie 6/8, Electrolux 700/800, AEG — łap w promocji.</p></div>
     <div class="tier"><i>Premium z sensem</i><b>6 000–15 000 zł</b><p>Pełny combi-steam (AEG SteamPro, Miele DGC) albo Neff z chowanymi drzwiami Slide&amp;Hide. Tylko jeśli wiesz, po co — wtedy warte każdej złotówki.</p></div>
   </div>
+
+  <h3>Konkretne modele <span class="tag">czerwiec 2026 · PL</span></h3>
+  <div class="picks">
+    <div class="pick"><i>Solidna baza</i><b>Amica ED37618X</b><p class="why">X-Type, 77 l, termoobieg z grzałką pierścieniową (2100 W), 11 funkcji, katalityczne czyszczenie, szybkie nagrzewanie. Piecze jak drożsi — myjesz ręcznie.</p><p class="price">~1 400–2 200 zł</p></div>
+    <div class="pick hot"><i>Komfort</i><b>Bosch HRG578CB7</b><p class="why">Serie 6, pyroliza, sonda termiczna, dodatek pary (SteamBake), termoobieg 3D, 71 l. Zestaw z rozdziału „komfort" — łap w promocji lub cashback BSH.</p><p class="price">~3 800–5 200 zł</p></div>
+    <div class="pick"><i>Premium</i><b>AEG BSK892230M</b><p class="why">SteamPro: para 100% + kombinacje z termoobiegiem, sonda Food Sensor, sous-vide. Pełny combi-steam dla tych, którzy naprawdę gotują. Alternatywa ergonomiczna: <strong>Neff B58VT68N0</strong> (Slide&amp;Hide + pyroliza).</p><p class="price">~7 000–9 500 zł</p></div>
+  </div>
 </section>
 
 <section class="sec" id="lodowka">
@@ -525,6 +551,13 @@ table.costs tr.hl td{background:color-mix(in srgb,var(--amber-wash) 55%,transpar
     <div class="tier"><i>Solidna baza</i><b>2 000–3 200 zł</b><p>Kombi 60 cm, inwerter, Total No Frost, klasa D–E, ~39 dB. Beko, Electrolux, LG, Samsung — rzetelne chłodzenie bez historii.</p></div>
     <div class="tier hot"><i>Komfort</i><b>3 500–6 000 zł</b><p>To samo + strefa 0°C z prawdziwego zdarzenia, ≤38 dB, klasa C/D, metalowe akcenty zamiast trzeszczącego plastiku. Bosch/Samsung/LG wyższe serie.</p></div>
     <div class="tier"><i>Premium z sensem</i><b>6 500–12 000+ zł</b><p>Liebherr z BioFresh — punkt odniesienia całej branży chłodniczej. Albo french door XXL, jeśli rodzina je więcej, niż lodówka mieści.</p></div>
+  </div>
+
+  <h3>Konkretne modele <span class="tag">czerwiec 2026 · PL</span></h3>
+  <div class="picks">
+    <div class="pick"><i>Solidna baza</i><b>Beko B5RCNA405HXB</b><p class="why">355 l netto, ProSmart inwerter, Total No Frost, ~36 dB, klasa D (nowa skala). Rzetelne chłodzenie bez historii — HarvestFresh to miły dodatek, nie powód dopłaty.</p><p class="price">~2 000–2 800 zł</p></div>
+    <div class="pick hot"><i>Komfort</i><b>Bosch KGN36VIDT</b><p class="why">321 l, VitaFresh XXL &lt;0°C&gt; (prawdziwa strefa świeżości), inwerter, Total No Frost, 2 obiegi, ~39 dB. Reguła z rozdziału w jednym modelu.</p><p class="price">~3 200–4 800 zł</p></div>
+    <div class="pick"><i>Premium</i><b>Liebherr CBNef 4815</b><p class="why">343 l, BioFresh (HydroSafe + DrySafe), DuoCooling, NoFrost, 38 dB, klasa C. Punkt odniesienia chłodnictwa — jeśli strefa 0°C to priorytet nr 1.</p><p class="price">~6 500–9 000 zł</p></div>
   </div>
 </section>
 
@@ -587,6 +620,13 @@ table.costs tr.hl td{background:color-mix(in srgb,var(--amber-wash) 55%,transpar
     <div class="tier hot"><i>Komfort</i><b>2 800–4 200 zł</b><p>Zeolit albo dopracowane AirDry, ≤42 dB, trzecia szuflada, lepsze kosze. Bosch/Siemens Serie 4–6, AEG 7000–8000. Zestaw na 12+ lat.</p></div>
     <div class="tier"><i>Premium z sensem</i><b>5 000–8 000 zł</b><p>Miele G7000 z AutoDos: trwałość jako filozofia. Wybór „kupuję raz", nie „kupuję lepiej myjącą".</p></div>
   </div>
+
+  <h3>Konkretne modele <span class="tag">czerwiec 2026 · PL</span></h3>
+  <div class="picks">
+    <div class="pick"><i>Solidna baza</i><b>Beko BDFN26440WP</b><p class="why">60 cm, 14 kpl., SelfDry (auto-otwieranie drzwi), 6 programów, czujnik w praktyce przez program Auto, ~44 dB, Aquastop. Uczciwie myje i suszy w budżecie.</p><p class="price">~1 900–2 500 zł</p></div>
+    <div class="pick hot"><i>Komfort</i><b>Bosch SMV6ZCX10E</b><p class="why">Serie 6 zintegrowana, PerfectDry (zeolit), 14 kpl., 40 dB, trzecia szuflada Vario3, Rackmatic. Najczęściej polecana zmywarka w testach — i słusznie.</p><p class="price">~3 200–4 300 zł</p></div>
+    <div class="pick"><i>Premium</i><b>Miele G 7362 SCVi AutoDos</b><p class="why">AutoDos + PowerDisk, 43 dB, szuflada 3D MultiFlex, QuickPowerWash 58 min, deklarowane testy 20 lat. Kupujesz raz — licz TCO, nie tylko cenę.</p><p class="price">~6 500–8 500 zł</p></div>
+  </div>
 </section>
 
 <section class="sec" id="okap">
@@ -638,6 +678,13 @@ table.costs tr.hl td{background:color-mix(in srgb,var(--amber-wash) 55%,transpar
     <div class="tier hot"><i>Komfort</i><b>1 800–3 500 zł</b><p>Silnik BLDC, ≤55 dB roboczo, dobre LED, filtry long-life. Tu kupuje się ciszę — najlepsza inwestycja kategorii.</p></div>
     <div class="tier"><i>Premium z sensem</i><b>4 000–10 000+ zł</b><p>Sufitowe, z silnikiem zewnętrznym, designerskie (Falmec, Elica) — gdy okap jest częścią architektury, nie dodatkiem.</p></div>
   </div>
+
+  <h3>Konkretne modele <span class="tag">czerwiec 2026 · PL</span></h3>
+  <div class="picks">
+    <div class="pick"><i>Solidna baza</i><b>Amica OKP6651S</b><p class="why">Kominowy 60 cm, klasa A++, do 619 m³/h, sterowanie slider, LED. Sprawdź dB na <strong>drugim biegu</strong> w karcie — nie na max. Filtry alu do zmywarki.</p><p class="price">~700–1 200 zł</p></div>
+    <div class="pick hot"><i>Komfort</i><b>Electrolux LFV626K</b><p class="why">Hob2Hood (auto z płytą Electrolux/AEG), 320–575 m³/h na biegach roboczych, 52 dB minimum, filtr węglowy w zestawie. Cichszy i mądrzejszy niż większość konkurencji w tej cenie.</p><p class="price">~1 800–2 800 zł</p></div>
+    <div class="pick"><i>Premium</i><b>Falmec Flipper NRS 85</b><p class="why">Przyścienny, technologia NRS (od ~37 dB), do 610 m³/h, szkło + stal. Albo <strong>Elica IKONA BL MAT/A/60</strong> nad wyspą z filtrami long-life — gdy okap ma być rzeźbą.</p><p class="price">~5 000–7 000 zł</p></div>
+  </div>
 </section>
 
 <section class="sec" id="mikrofala">
@@ -659,6 +706,13 @@ table.costs tr.hl td{background:color-mix(in srgb,var(--amber-wash) 55%,transpar
   </ul>
 
   <aside class="box pro"><b class="t">✅ Szybki wybór</b><p>Panasonic z inwerterem albo flatbed dowolnej rzetelnej marki, 800–1000 W, proste pokrętła — koniec researchu. Zaoszczędzone godziny przeznacz na wybór zmywarki, tam się bardziej opłaci.</p></aside>
+
+  <h3>Konkretne modele <span class="tag">czerwiec 2026 · PL</span></h3>
+  <div class="picks">
+    <div class="pick hot"><i>Wybór domyślny</i><b>Panasonic NN-SD38QS</b><p class="why">Inwerter 1000 W (prawdziwe 50% mocy), 29 l, 7 poziomów, Auto Clean. Jedyna technologia warta szukania w tej kategorii — reszta to obudowa.</p><p class="price">~550–750 zł</p></div>
+    <div class="pick"><i>Flatbed</i><b>Sharp YC-QG234AE-B</b><p class="why">Bez talerza (większa przestrzeń, łatwiejsze mycie), 900 W, 23 l. Brak inwertera — akceptuj kompromis przy rozmrażaniu albo dopłać do Panasonic.</p><p class="price">~650–900 zł</p></div>
+    <div class="pick"><i>Do zabudowy</i><b>Panasonic NN-DF38PBEPG</b><p class="why">Combi: inwerter 1000 W + grill + piekarnik do 200°C, flatbed, Eco Kombi. Sensowne w kawalerce bez piekarnika — w pełnej kuchni duplikat.</p><p class="price">~1 400–1 900 zł</p></div>
+  </div>
 </section>
 
 <section class="sec" id="male-agd">
@@ -696,6 +750,13 @@ table.costs tr.hl td{background:color-mix(in srgb,var(--amber-wash) 55%,transpar
   </ul>
 
   <aside class="box pro"><b class="t">✅ Reguła 30 dni</b><p>Chcesz małe AGD? Zapisz datę i wróć za 30 dni. Jeśli przez miesiąc trzykrotnie złapiesz się na myśli „teraz by się przydało" — kupuj spokojnie, będzie używane. Jeśli nie — właśnie zaoszczędziłeś miejsce na blacie i kilkaset złotych.</p></aside>
+
+  <h3>Konkretne modele <span class="tag">czerwiec 2026 · PL</span></h3>
+  <div class="picks">
+    <div class="pick hot"><i>Kawa — automat</i><b>DeLonghi Magnifica S ECAM 22.110.B</b><p class="why">Młynek żarnowy, wyjmowany blok zaparzający (myjesz pod kranem), cappuccino ręczne. Klasyk budżetowej klasy premium — serwis i części dostępne.</p><p class="price">~1 600–2 400 zł</p></div>
+    <div class="pick"><i>Kawa — przelew</i><b>Technivorm Moccamaster KBG</b><p class="why">Legenda trwałości, SCA-certified, części od dekad. Najlepsza czarna kawa w dużych ilościach — pod warunkiem dobrego młynka obok.</p><p class="price">~1 300–1 700 zł</p></div>
+    <div class="pick"><i>Reszta blatu</i><b>Anova Precision Cooker Nano</b><p class="why">Sous-vide za ~300–450 zł + <strong>waga + termometr</strong> (~100 zł) = najtańszy skok jakości mięs. Cyrkulator, nie air fryer — masz piekarnik z termoobiegiem.</p><p class="price">~300–600 zł</p></div>
+  </div>
 </section>
 
 <section class="sec" id="smart">
@@ -931,6 +992,7 @@ table.costs tr.hl td{background:color-mix(in srgb,var(--amber-wash) 55%,transpar
       <li>Booster + timer z wyłączeniem na każde pole</li>
       <li>Strefa flex — jeśli używasz brytfann</li>
       <li>Czujnik smażenia w średniej półce</li>
+      <li><em>Modele:</em> PUE611BB5E · PVS651FC5E · PXY875DC1E</li>
     </ul></div>
     <div class="check"><h4>♨️ Piekarnik</h4><ul>
       <li>Pyroliza (prawdziwa, nie „aqua")</li>
@@ -939,6 +1001,7 @@ table.costs tr.hl td{background:color-mix(in srgb,var(--amber-wash) 55%,transpar
       <li>Dodatek pary do pieczywa</li>
       <li>Prowadnice teleskopowe (pyro-proof?)</li>
       <li>3–4 szyby w drzwiach, demontowalne</li>
+      <li><em>Modele:</em> ED37618X · HRG578CB7 · BSK892230M</li>
     </ul></div>
     <div class="check"><h4>❄️ Lodówka</h4><ul>
       <li>Kompresor inwerterowy (gwarancja 10 lat)</li>
@@ -947,6 +1010,7 @@ table.costs tr.hl td{background:color-mix(in srgb,var(--amber-wash) 55%,transpar
       <li>Strefa świeżości ~0°C z regulacją wilgotności</li>
       <li>Klasa C/D (nowa skala) — licz dopłatę do A</li>
       <li>Pojemność NETTO + zmierzona nisza i zawiasy</li>
+      <li><em>Modele:</em> B5RCNA405HXB · KGN36VIDT · CBNef 4815</li>
     </ul></div>
     <div class="check"><h4>💧 Zmywarka</h4><ul>
       <li>60 cm (45 tylko z braku miejsca)</li>
@@ -955,6 +1019,7 @@ table.costs tr.hl td{background:color-mix(in srgb,var(--amber-wash) 55%,transpar
       <li>Program AUTO z czujnikiem mętności</li>
       <li>Pełny Aquastop na wężu</li>
       <li>Kosze: regulacja, składane kolce — przymierz garnek</li>
+      <li><em>Modele:</em> BDFN26440WP · SMV6ZCX10E · G 7362 SCVi</li>
     </ul></div>
     <div class="check"><h4>🌀 Okap</h4><ul>
       <li>Wydajność = kubatura × 10–12 na biegu 2–3</li>
@@ -963,6 +1028,7 @@ table.costs tr.hl td{background:color-mix(in srgb,var(--amber-wash) 55%,transpar
       <li>Kanał 150 mm bez redukcji, gładka rura</li>
       <li>Szerokość ≥ płyty (wyspa: szerzej)</li>
       <li>Filtry: alu do zmywarki, węgiel long-life</li>
+      <li><em>Modele:</em> OKP6651S · LFV626K · Flipper NRS 85</li>
     </ul></div>
     <div class="check"><h4>📐 Instalacja przed zakupem</h4><ul>
       <li>400 V (2–3 fazy) do płyty — albo plan na limit mocy</li>
